@@ -25,6 +25,7 @@ All nine repositories in this project are governed by a single discrete algebrai
 | **6. Applied Information & Signal**<br>応用・4次元空間変調と情報幾何 | Self-synchronizing quaternion frame ($C_{12} / C_{60}$) on $S^3$ | Orthogonal channel separation & noise pruning | [4d-quaternion-spatial-modulation](https://github.com/MU-300/4d-quaternion-spatial-modulation) |
 | **7. Applied Spatial AI**<br>応用・4次元四元数空間AI | Algebraic rounding into invariant principal ideals (Zero-Seats) | Spontaneous pruning of redundant degrees of freedom (apoptosis) | [4d-quaternion-spatial-ai-architecture](https://github.com/MU-300/4d-quaternion-spatial-ai-architecture) |
 | **8. Higher-Order Phase-Coupling**<br>高次位相結合トポロジー | Hopf-wound $E_8$ coherence in local discrete closed domains ($P_1+P_2=1$) | Boundary apoptosis of thermal/non-synchronous degrees of freedom ($P_2$) | [Hopf-Wound-E8-Phase-Coupling-Topology](https://github.com/MU-300/Hopf-Wound-E8-Phase-Coupling-Topology) |
+| **9. Discrete Phase Averaging & Quantum Interference**<br>離散位相平均化・量子干渉 | Phase-averaged sampling afterimage ($C_n$) emerging as interference fringes on $P_1$ | Boundary apoptosis of which-path phase correlation ($P_2 \to 0$) & complementary $+45^\circ / -45^\circ$ extraction | `Discrete-Phase-Averaging-Quantum-Interference` |
 ---
 
 ### License / ライセンス
