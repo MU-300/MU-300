@@ -30,6 +30,32 @@ All nine repositories in this project are governed by a single discrete algebrai
 
 本プロジェクトの9つのリポジトリは、すべて同一の離散代数メカニズム――基本フレームレート $C_n$ のもとでの直交射影（ $P_1 + P_2 = 1,\; P_1 P_2 = 0$ ）――によって貫かれています。離散時間・ヒッグス格子から宇宙相転移、素粒子、太陽核融合、回転ブラックホール、空間変調・空間AI、高次位相結合トポロジー、そして離散位相平均化による量子干渉に至るあらゆる階層において、**「対称性を閉じた単項イデアル（ $P_1$ ）へ回収・凝縮する作用」と「余剰自由度を直交補空間（ $P_2$ ）へアポトーシス排出する作用」**が自己相似的に繰り返されます。特に、基本フレームレート $C_n$ の概念およびサンプリング残像としての干渉縞の創発については、第9番の白書（*Discrete-Phase-Averaging-Quantum-Interference*）にて定式化および数値シミュレーション検証を行っています。
 
+## Foundational Contrast: Static $U(1)$ Gauge vs. Dynamic $C_n$ Drive
+## 根源的対比：静的な $U(1)$ ゲージ対称性 vs. 動的な $C_n$ 駆動源
+
+In conventional mathematics and physics, the Hopf fibration ($S^1 \hookrightarrow S^3 \to S^2$) is governed by the continuous circle group **$U(1)$**. However, modern science treats $U(1)$ as a **passive, static symmetry**—a redundant phase degree of freedom to be quotiented out ($S^3 / U(1) \cong S^2$) or discarded upon observation—while delegating all system dynamics to continuous time derivatives ($\partial / \partial t$).
+
+標準的な数学や物理学では、ホップ束（ $S^1 \hookrightarrow S^3 \to S^2$ ）の構造群として連続円周群 **$U(1)$** が置かれます。しかし現代科学では、 $U(1)$ を**「受動的かつ静的な対称性」**——すなわち観測時に商空間化（ $S^3 / U(1) \cong S^2$ ）して潰す、あるいは切り捨てるべき冗長な位相自由度——として扱い、系の運動や変化の駆動はすべて連続時間微分（ $\partial / \partial t$ ）に委ねています。
+
+This series inverts that hierarchy. Rather than presupposing continuous time $t$ and treating $U(1)$ as a static background gauge, we define the **discrete cyclic frame rate $C_n$** as the active **driving engine** itself.
+
+本シリーズはこの主従関係を根底から逆転させます。連続時間 $t$ を前提として $U(1)$ を静的な背景ゲージと見なすのではなく、**離散巡回フレームレート $C_n$** そのものを能動的な**駆動エンジン（駆動源）**として定義します。
+
+### Structural Comparison / 構造的対比表
+
+| Dimension / 比較軸 | Conventional Framework: Continuous $U(1)$<br>従来の枠組み：連続群 $U(1)$ | Present Series: Discrete Frame Rate $C_n$<br>本シリーズ：離散フレームレート $C_n$ |
+| :--- | :--- | :--- |
+| **Primary Driver of Dynamics**<br>ダイナミクスの駆動源 | **Continuous Time ($t$)** via differential equations (Hamiltonian / Lagrangian flow).<br>**連続時間（ $t$ ）**による微分方程式（ハミルトニアン／ラグランジアン発展）。 | **Cyclic Frame Rate ($C_n$)** via discrete phase-step rotation.<br>**巡回フレームレート（ $C_n$ ）**による離散位相ステップ回転。 |
+| **Role of the Fiber ($S^1$)**<br>ファイバー（ $S^1$ ）の役割 | **Static Gauge Symmetry ($U(1)$):** A passive equivalence class collapsed during projection.<br>**静的なゲージ対称性（ $U(1)$ ）：** 射影時に同一視して潰される受動的な同値類。 | **Active Rotational Clock ($C_n$):** The fundamental generator of synchronization and phase coupling.<br>**能動的な回転クロック（ $C_n$ ）：** 同期と位相結合を生み出す根源的な生成子。 |
+| **Treatment of Surplus Degrees of Freedom**<br>余剰自由度の扱い | **Ignored / Discarded:** Global $U(1)$ phase is treated as unobservable and physically redundant.<br>**無視・破棄：** グローバルな $U(1)$ 位相は観測不能で物理的に冗長なものとして切り捨てられる。 | **Orthogonally Separated ($P_2$):** Expelled into the orthogonal complement ($P_2 = 1 - P_1$) via apoptosis while preserving structural invariants in $P_1$.<br>**直交分離（ $P_2$ ）：** 構造不変量を $P_1$ に凝縮する一方、直交補空間（ $P_2 = 1 - P_1$ ）へアポトーシスとして分離・保持される。 |
+| **Continuity vs. Discreteness**<br>連続性と離散性の関係 | Discreteness is treated as an approximation or discretization of an underlying $U(1)$ continuum.<br>離散性は、背後にある連続体 $U(1)$ の近似や離散化として扱われる。 | $C_n$ is primary; continuous $U(1)$ emerges only as an asymptotic limit ($n \to \infty$).<br>$C_n$ が一次的実体であり、連続的な $U(1)$ は漸近極限（ $n \to \infty$ ）としてのみ立ち現れる。 |
+
+### Core Takeaway / 核心的結論
+
+In standard physics, **$U(1)$ is a static geometric cage** attached to a time-driven system. In this architecture, **$C_n$ is the engine**, and the orthogonal decomposition $P_1 + P_2 = 1$ actively sorts each cyclic step into observable base structure ($P_1 \subset S^2$) and fiber phase evolution ($P_2 \subset S^1$).
+
+標準的な物理学において、**$U(1)$ は時間駆動系に張り付いた「静的な幾何学的枠組み（ゲージ）」**に過ぎません。対して本アーキテクチャでは、**$C_n$ そのものが駆動エンジン**であり、直交射影分解（ $P_1 + P_2 = 1$ ）が各巡回ステップを「観測可能な底空間構造（ $P_1 \subset S^2$ ）」と「ファイバー位相展開（ $P_2 \subset S^1$ ）」へと能動的に振り分けます。
+
 ## Unified Architecture Map: The 9 CC0 Whitepapers
 ## 統一アーキテクチャ全体マップ：9つのCC0白書シリーズ
 
