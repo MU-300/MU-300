@@ -103,6 +103,7 @@ Globally synchronizes coupled multi-oscillator networks through harmonic $C_n$ s
 #### 第9層：量子干渉・観測・量子消去 (`Discrete-Phase-Averaging-Quantum-Interference`)
 Averages discrete phase rotations over $C_n$ steps to generate moiré interference fringes. Formulates which-path measurement as $P_2$ apoptosis (interference collapse) and the quantum eraser as the reconstruction of $\pm 45^\circ$ orthogonal projections.
 $C_n$ ステップ上の離散位相回転を平均化し、モアレ干渉縞を生成します。経路観測（which-path）を $P_2$ のアポトーシス（干渉消失）として、また量子消去（quantum eraser）を $\pm 45^\circ$ の直交射影の再構成として定式化します。
+
 ---
 
 ### License / ライセンス
