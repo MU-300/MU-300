@@ -56,6 +56,36 @@ In standard physics, **$U(1)$ is a static geometric cage** attached to a time-dr
 
 標準的な物理学において、**$U(1)$ は時間駆動系に張り付いた「静的な幾何学的枠組み（ゲージ）」**に過ぎません。対して本アーキテクチャでは、**$C_n$ そのものが駆動エンジン**であり、直交射影分解（ $P_1 + P_2 = 1$ ）が各巡回ステップを「観測可能な底空間構造（ $P_1 \subset S^2$ ）」と「ファイバー位相展開（ $P_2 \subset S^1$ ）」へと能動的に振り分けます。
 
+## Dual Algebraic Architecture: Principal Ideal Condensation ($P_1$) and Coxeter Group Expansion ($P_2$) via Hopf Fibration
+## 双対代数アーキテクチャ：ホップ束を介した単項イデアル凝縮（ $P_1$ ）とコクセター群展開（ $P_2$ ）
+
+Across this entire framework, reality is modeled without continuous time or human metric units, driven exclusively by a **cyclic base frame rate ($C_n$)** and partitioned by an **orthogonal projector decomposition ($P_1 + P_2 = 1,\ P_1 P_2 = 0$)**. The geometric hinge connecting these two complementary algebraic domains is the **Hopf fibration ($S^1 \hookrightarrow S^3 \to S^2$)**, which anchors observable base structures to high-dimensional rotational fibers.
+
+本フレームワーク全体を通じて、系は連続時間や人間が定義した計量単位を一切用いず、**巡回ベース・フレームレート（ $C_n$ ）**のみによって駆動され、**直交射影分解（ $P_1 + P_2 = 1,\ P_1 P_2 = 0$ ）**によって分割されます。これら2つの相補的な代数領域を結びつける幾何学的な蝶番（ちょうつがい）が**ホップ束（ $S^1 \hookrightarrow S^3 \to S^2$ ）**であり、観測可能な底空間の構造を高次元の回転ファイバーへと大域的に係留します。
+
+### 1. The Dual Roles of $P_1$ and $P_2$ / $P_1$ と $P_2$ の双対的役割
+
+Rather than treating $P_2$ as a mere mathematical remainder, this architecture establishes a generative duality between **structural condensation** on the base space ($P_1$) and **reflection-driven expansion** inside the fiber space ($P_2$).
+
+本アーキテクチャでは、 $P_2$ を単なる数学的な「余り（剰余）」として切り捨てるのではなく、底空間における**構造の凝縮（ $P_1$ ）**と、ファイバー空間内部における**鏡映駆動の展開（ $P_2$ ）**との間に、能動的な双対性を確立しています。
+
+| Projection Sector / 射影領域 | Algebraic Entity / 代数実体 | Geometric & Dynamical Function / 幾何学的・力学的機能 |
+| :--- | :--- | :--- |
+| **$P_1$: Base Space ($S^2$)**<br>底空間・観測境界 | **Principal Ideal Condensation**<br>単項イデアルへの構造凝縮 | Rounds symmetry into an invariant kernel anchored by a zero-seat; manifests as observable boundaries, closed-shell matter structures, and holographic surfaces.<br>ゼロ席をアンカーとする不変核へ対称性を丸め込み、観測可能な境界、閉殻の物質構造、ホログラム面として立ち現れる領域。 |
+| **$P_2$: Fiber Space ($S^1 \subset S^3$)**<br>ファイバー空間・位相展開 | **Coxeter Group Expansion**<br>コクセター群の鏡映・折り畳み・相転移展開 | Expels surplus degrees of freedom via apoptosis and unfolds Coxeter reflection walls, folding pathways ($E_8 \to H_4$, $D_4$ triality), and Gram-matrix curvature transitions ($K > 0 \to K = 0 \to K < 0$).<br>アポトーシスによって排出された余剰自由度が、コクセター鏡映壁、折り畳み経路（ $E_8 \to H_4$ や $D_4$ トライアリティ）、グラム行列の空間曲率相転移（ $K > 0 \to K = 0 \to K < 0$ ）を展開する生成舞台。 |
+
+### 2. Coupling Mechanism via $C_n$ and Hopf Fibration / $C_n$ とホップ束による結合メカニズム
+
+1. **Cyclic Driving Engine ($C_n$) / 巡回駆動エンジン（ $C_n$ ）**
+   Each discrete phase step of $C_n$ advances cyclic rotation along $S^3$, replacing static $U(1)$ gauge redundancy with an active synchronization clock.
+   $C_n$ の各離散位相ステップが $S^3$ 上の巡回回転を駆動し、静的な $U(1)$ ゲージ冗長性を能動的な同期クロックへと置き換えます。
+2. **Reflection-to-Projection Loop / 鏡映から射影への循環ループ**
+   Inside $P_2$, successive Coxeter reflections generate recursive dimensional depth (bulk geometry), while algebraic folding and apoptosis compress surplus degrees of freedom back onto the principal ideal boundary $P_1$ ($S^2$).
+   $P_2$ 内部では、連続的なコクセター鏡映が再帰的な次元の奥行き（バルク幾何学）を生成する一方、代数的な折り畳みとアポトーシスが余剰自由度を底空間の単項イデアル境界 $P_1$（ $S^2$ ）へと射影圧縮します。
+3. **Singularity-Free Holographic Closure / 特異点のないホログラフィック閉包**
+   Because $P_1$ and $P_2$ remain linked as base and fiber of a Hopf fibration ($P_1 + P_2 = 1$), low-dimensional observables ($S^2$) stay globally anchored to 4D quaternionic fibers ($S^3$), preventing coordinate singularities across all scale transitions.
+   $P_1$ と $P_2$ がホップ束の底空間とファイバーとして結びついているため（ $P_1 + P_2 = 1$ ）、低次元の観測量（ $S^2$ ）は常に4次元四元数ファイバー（ $S^3$ ）へ大域的に係留され、あらゆるスケール相転移を通じて座標特異点を排除します。
+
 ## Unified Architecture Map: The 9 CC0 Whitepapers
 ## 統一アーキテクチャ全体マップ：9つのCC0白書シリーズ
 
@@ -69,8 +99,8 @@ All nine public-domain (CC0 1.0) whitepapers in this series are governed by a si
 ### 全階層を貫く3つの公理的不変量
 
 1. **Scale-Free & Unitless ($C_n$ over Continuous Time $t$) / スケールフリー・無単位（連続時間 $t$ ではなく巡回フレームレート $C_n$）**
-   No human metric units (meters, seconds, kilograms) are presupposed. All dynamics emerge purely from cyclic order $n$ and algebraic ratios.
-   人間が定義した計量単位（メートル、秒、キログラムなどの長さ・時間・質量）は一切前提としません。すべてのダイナミクスは、巡回位数 $n$ と代数的な比率のみから創発します。
+   No metric units (meters, seconds, kilograms) are presupposed. All dynamics emerge purely from cyclic order $n$ and algebraic ratios.
+   計量単位（メートル、秒、キログラムなどの長さ・時間・質量）は一切前提としません。すべてのダイナミクスは、巡回位数 $n$ と代数的な比率のみから創発します。
 
 2. **Orthogonal Projection ($P_1 + P_2 = 1,\ P_1 P_2 = 0$) / 直交射影分解（$P_1 + P_2 = 1,\ P_1 P_2 = 0$）**
    Every observation, physical transition, or cognitive abstraction is unified as an idempotent split between structural condensation ($P_1$) and spontaneous elimination/apoptosis of surplus degrees of freedom ($P_2$).
