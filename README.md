@@ -59,9 +59,9 @@ In standard physics, **$U(1)$ is a static geometric cage** attached to a time-dr
 ## Dual Algebraic Architecture: Principal Ideal Condensation ($P_1$) and Coxeter Group Expansion ($P_2$) via Hopf Fibration
 ## 双対代数アーキテクチャ：ホップ束を介した単項イデアル凝縮（ $P_1$ ）とコクセター群展開（ $P_2$ ）
 
-Across this entire framework, reality is modeled without continuous time or human metric units, driven exclusively by a **cyclic base frame rate ($C_n$)** and partitioned by an **orthogonal projector decomposition ($P_1 + P_2 = 1,\ P_1 P_2 = 0$)**. The geometric hinge connecting these two complementary algebraic domains is the **Hopf fibration ($S^1 \hookrightarrow S^3 \to S^2$)**, which anchors observable base structures to high-dimensional rotational fibers.
+Across this entire framework, reality is modeled without continuous time or metric units, driven exclusively by a **cyclic base frame rate ($C_n$)** and partitioned by an **orthogonal projector decomposition ($P_1 + P_2 = 1,\ P_1 P_2 = 0$)**. The geometric hinge connecting these two complementary algebraic domains is the **Hopf fibration ($S^1 \hookrightarrow S^3 \to S^2$)**, which anchors observable base structures to high-dimensional rotational fibers.
 
-本フレームワーク全体を通じて、系は連続時間や人間が定義した計量単位を一切用いず、**巡回ベース・フレームレート（ $C_n$ ）**のみによって駆動され、**直交射影分解（ $P_1 + P_2 = 1,\ P_1 P_2 = 0$ ）**によって分割されます。これら2つの相補的な代数領域を結びつける幾何学的な蝶番（ちょうつがい）が**ホップ束（ $S^1 \hookrightarrow S^3 \to S^2$ ）**であり、観測可能な底空間の構造を高次元の回転ファイバーへと大域的に係留します。
+本フレームワーク全体を通じて、系は連続時間や計量単位を一切用いず、**巡回ベース・フレームレート（ $C_n$ ）**のみによって駆動され、**直交射影分解（ $P_1 + P_2 = 1,\ P_1 P_2 = 0$ ）**によって分割されます。これら2つの相補的な代数領域を結びつける幾何学的な蝶番（ちょうつがい）が**ホップ束（ $S^1 \hookrightarrow S^3 \to S^2$ ）**であり、観測可能な底空間の構造を高次元の回転ファイバーへと大域的に係留します。
 
 ### 1. The Dual Roles of $P_1$ and $P_2$ / $P_1$ と $P_2$ の双対的役割
 
