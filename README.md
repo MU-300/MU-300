@@ -119,7 +119,7 @@ All nine public-domain (CC0 1.0) whitepapers in this series are governed by a si
 
 ---
 
-### Hierarchical Integration of the 14 Whitepapers / 14の白書の階層統合マップ
+### Hierarchical Integration of the 15 Whitepapers / 15の白書の階層統合マップ
 
 **Layer 1: Foundational Kinematics & Discrete Time ([`Discrete-Time-As-Cyclic-Rotation`](https://github.com/MU-300/Discrete-Time-As-Cyclic-Rotation))**  
 Replaces continuous time $t$ with discrete cyclic phase steps $C_n$ on unit rotation. Establishes the foundational split between observable rotation states ($P_1$: base-space projection) and internal cyclic phase periodicity ($P_2$: $S^1$ fiber).
@@ -209,11 +209,11 @@ Applies non-crystallographic $H_4$ (600-cell) Hopf fibration ($S^1 \hookrightarr
 
 ---
 
-**Layer 12: Solar System Orthogonal Projection & Barycentric Apoptosis ([`Solar-System-Orthogonal-Projection-Architecture`](https://github.com/MU-300/Solar-System-Orthogonal-Projection-Architecture))**  
-Derives the non-metric algebraic architecture of the Solar System from $F_4$ 24-cell orthogonal decomposition ($P_1 + P_2 = 1$), barycentric boundary apoptosis, outer boundary orthogonal axis transitions, and solar Hopf bundle $A_4$ rewind hierarchies synchronized over cyclic frame rate $C_n$.
+**Layer 12: Solar System Orthogonal Projection & Barycentric Apoptosis ([`Solar-System-Orthogonal-Projection-Architecture`](https://github.com/MU-300/Solar-System-Orthogonal-Projection-Architecture) / Companion: [`Discrete-Asteroid-Belt-Kirkwood-Gaps`](https://github.com/MU-300/Discrete-Asteroid-Belt-Kirkwood-Gaps))**  
+Derives the non-metric algebraic architecture of the Solar System from $F_4$ 24-cell orthogonal decomposition ($P_1 + P_2 = 1$), barycentric boundary apoptosis, outer boundary orthogonal axis transitions, and solar Hopf bundle $A_4$ rewind hierarchies synchronized over cyclic frame rate $C_n$. In the companion study, Sun–Jupiter double-barycentric boundary apoptosis and $C_{720}$ rational phase-locking ($4:1, 3:1, 5:2, 7:3, 2:1$) carve the Kirkwood gaps and retain fragmented Hurwitz asteroid clusters in $P_1$.
 
-**第12層：太陽系直交射影アーキテクチャと重心アポトーシス ([`Solar-System-Orthogonal-Projection-Architecture`](https://github.com/MU-300/Solar-System-Orthogonal-Projection-Architecture))**  
-F₄ 正24胞体の直交分解（P₁ + P₂ = 1）、共通重心境界におけるアポトーシス、外縁境界の直交軸遷移、および巡回フレームレート Cₙ に同期した太陽ホップ束の A₄ リワインド階層から、計量を使わない純粋代数モデルとして太陽系構造を導出します。
+**第12層：太陽系直交射影アーキテクチャと重心アポトーシス ([`Solar-System-Orthogonal-Projection-Architecture`](https://github.com/MU-300/Solar-System-Orthogonal-Projection-Architecture) / Companion: [`Discrete-Asteroid-Belt-Kirkwood-Gaps`](https://github.com/MU-300/Discrete-Asteroid-Belt-Kirkwood-Gaps))**  
+F₄ 正24胞体の直交分解（P₁ + P₂ = 1）、共通重心境界におけるアポトーシス、外縁境界の直交軸遷移、および巡回フレームレート Cₙ に同期した太陽ホップ束の A₄ リワインド階層から、計量を使わない純粋代数モデルとして太陽系構造を導出します。さらに姉妹白書では、太陽―木星の二重重心境界アポトーシスと C₇₂₀ 有理数位相ロック（4:1, 3:1, 5:2, 7:3, 2:1）によってカークウッドの空隙が刻まれ、P₁ 側に断片化したフルヴィッツ小惑星クラスターが残留する機構を定式化しています。
 
 ---
 
