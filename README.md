@@ -1,6 +1,13 @@
 # Discrete Algebraic Cosmology & Particle Architecture
 (直交射影と単項イデアル・有限コクセター群による離散数理物理アーキテクチャ)
 
+### Digital Monograph (Jupyter Book) / デジタル書籍（単項イデアルによる数理モデル宇宙論）
+
+* **[Read the English Edition: *Principal Ideal Cosmology*](https://mu-300.github.io/Principal-Ideal-Cosmology-EN/)**
+  *(Full online monograph covering orthogonal projection $P_1 + P_2 = 1$, Coxeter lattices, Hopf bundles, and discrete cyclic rotation $C_n$)*
+* **[日本語版を読む：『単項イデアルによる数理モデル宇宙論』](https://mu-300.github.io/Principal-Ideal-Cosmology/)**
+  *（直交分解 $P_1 + P_2 = 1$・コクセター格子・ホップ束・離散周期 $C_n$ による宇宙論の体系書）*
+
 ### Interactive 4D Visualizer / 4次元正24胞体インタラクティブモデル
 * **[▶ Launch 24-Cell (16 + 8) 4D Interactive Visualizer](https://mu-300.github.io/MU-300/24_16_8_4d.html)**
   <br><i>(Interactive 4D projection of the 24-cell decomposing into 8 pure integer units $Q_8$ and 16 half-integer units, with chiral isoclinic rotation controls)</i>
