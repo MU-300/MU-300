@@ -119,57 +119,117 @@ All nine public-domain (CC0 1.0) whitepapers in this series are governed by a si
 
 ---
 
-### Hierarchical Integration of the 9 Whitepapers
-### 9つの白書の階層統合マップ
+### Hierarchical Integration of the 14 Whitepapers / 14の白書の階層統合マップ
 
-#### Layer 1: Foundational Kinematics & Discrete Time
-#### 第1層：基礎運動学・離散時間 (`Discrete-Time-As-Cyclic-Rotation`)
+**Layer 1: Foundational Kinematics & Discrete Time (`Discrete-Time-As-Cyclic-Rotation`)**
 Replaces continuous time $t$ with discrete cyclic phase steps $C_n$ on unit rotation. Establishes the foundational split between observable rotation states ($P_1$: base-space projection) and internal cyclic phase periodicity ($P_2$: $S^1$ fiber).
-連続時間 $t$ を廃止し、単位回転上の離散的な巡回位相ステップ $C_n$ へと置換します。観測可能な回転状態（$P_1$：底空間への射影）と、内部の巡回位相周期（$P_2$：$S^1$ ファイバー）を分離する出発点となる階層です。
 
-#### Layer 2: Symmetry & Mass Generation
-#### 第2層：対称性と質量生成・格子構造 (`Affine-E8-Higgs-Lattice-Model`)
+**第1層：基礎運動学・離散時間 (`Discrete-Time-As-Cyclic-Rotation`)**
+連続時間 t を廃止し、単位回転上の離散的な巡回位相ステップ Cₙ へと置換します。観測可能な回転状態（P₁：底空間への射影）と、内部の巡回位相周期（P₂：S¹ ファイバー）を分離する出発点となる階層です。
+
+---
+
+**Layer 2: Symmetry & Mass Generation (`Affine-E8-Higgs-Lattice-Model`)**
 Drives $E_8 \to H_4$ folding and discrete Coxeter reflection cycles via $C_n$. Describes the mechanism that condenses invariant lattice cores into $P_1$ while expelling symmetry-breaking vacuum/Higgs degrees of freedom into the orthogonal complement $P_2$.
-$E_8$ から $H_4$ への折り畳みと、離散コクセター鏡映サイクルを $C_n$ で駆動します。不変な格子コアを $P_1$ に凝縮し、対称性を破る真空・ヒッグス自由度を直交補空間 $P_2$ へ排出するメカニズムを記述します。
 
-#### Layer 3: Cosmological Projection & Spatial Curvature Phase Transitions
-#### 第3層：宇宙論的射影・空間曲率相転移 (`Discrete-Cosmological-Projection-Architecture`)
+**第2層：対称性と質量生成・格子構造 (`Affine-E8-Higgs-Lattice-Model`)**
+E₈ から H₄ への折り畳みと、離散コクセター鏡映サイクルを Cₙ で駆動します。不変な格子コアを P₁ に凝縮し、対称性を破る真空・ヒッグス自由度を直交補空間 P₂ へ排出するメカニズムを記述します。
+
+---
+
+**Layer 3: Cosmological Projection & Spatial Curvature Phase Transitions (`Discrete-Cosmological-Projection-Architecture`)**
 Steps through Gram-matrix eigenvalue sign regimes (spherical $K > 0 \to$ flat $K = 0 \to$ hyperbolic $K < 0$) in discrete steps. Projects finite 4D $S^3$ structure ($P_1$) onto macroscopic 3D space and boundary horizons ($P_2$).
-グラム行列の固有値符号レジーム（球面 $K > 0 \to$ 平坦 $K = 0 \to$ 双曲 $K < 0$）を離散ステップで遷移させます。有限の4次元 $S^3$ 構造（$P_1$）を、巨視的な3次元空間および境界ホライズン（$P_2$）へと射影展開します。
 
-#### Layer 4: Particle Generations & Matter Structure (Triality)
-#### 第4層：素粒子世代と物質構造・トライアリティ (`D4-Triality-3Cycle-Particle-Model`)
+**第3層：宇宙論的射影・空間曲率相転移 (`Discrete-Cosmological-Projection-Architecture`)**
+グラム行列の固有値符号レジーム（球面 K > 0 → 平坦 K = 0 → 双曲 K < 0）を離散ステップで遷移させます。有限の4次元 S³ 構造（P₁）を、巨視的な3次元空間および境界ホライズン（P₂）へと射影展開します。
+
+---
+
+**Layer 4: Particle Generations & Matter Structure (`D4-Triality-3Cycle-Particle-Model`)**
 Cycles through the 3-fold $D_4$ triality automorphism ($8_v, 8_s, 8_c$) under $C_3 / C_6$ periodicity. Orthogonally separates closed-shell stability (8-cell: $P_1$) from reactive bonding vectors (16-cell: $P_2$), uniting them as matter structure in the 24-cell ($F_4$).
-$C_3 / C_6$ 周期により、$D_4$ トライアリティの3重自己同型（$8_v, 8_s, 8_c$）を巡回させます。閉殻の安定性（正8胞体：$P_1$）と結合反応のベクトル（正16胞体：$P_2$）を直交分離し、正24胞体（$F_4$）において物質構造として統合します。
 
-#### Layer 5: Nuclear Fusion Chain & Neutrino Phase
-#### 第5層：核融合連鎖とニュートリノ位相 (`Discrete-PP-Chain-Neutrino-Phase-Model`)
-Quantizes each stage of the proton-proton chain reaction (pp-chain) as discrete phase-locking steps. Retains bound nuclear energy states in $P_1$ while ejecting uncoupled lepton/neutrino phase ($P_2$) outward along $S^1$ fibers.
-陽子-陽子連鎖反応（ppチェイン）の各段階を、離散的な位相同期ステップとして量子化します。束縛された核エネルギー状態を $P_1$ に保持しつつ、非結合のレプトン・ニュートリノ位相（$P_2$）を $S^1$ ファイバーに沿って外部へ放出します。
+**第4層：素粒子世代と物質構造・トライアリティ (`D4-Triality-3Cycle-Particle-Model`)**
+C₃ / C₆ 周期により、D₄ トライアリティの3重自己同型（8ᵥ, 8ₛ, 8꜀）を巡回させます。閉殻の安定性（正8胞体：P₁）と結合反応のベクトル（正16胞体：P₂）を直交分離し、正24胞体（F₄）において物質構造として統合します。
 
-#### Layer 6: Rotating Black Holes & Event Horizons
-#### 第6層：回転ブラックホールと事象の地平面 (`Rotating-Black-Hole-Geometric-Map`)
-Defines frame-dragging around the rotational axis as discrete angular steps. Maps interior $S^3$ Clifford parallels ($P_1$) across the event-horizon boundary onto exterior $S^2$ radiation and jets ($P_2$).
-回転軸まわりの慣性系引きずり（フレーム・ドラッギング）を離散的な角ステップとして規定します。内部の $S^3$ クリフォード平行線（$P_1$）を、事象の地平面境界越しに外部の $S^2$ 放射・ジェット（$P_2$）へと写像します。
+---
 
-#### Layer 7: 4D Spatial Modulation & Spatial AI Architecture
-#### 第7層：4次元空間変調と空間AIアーキテクチャ (`4d-quaternion-spatial-modulation` / Companion: `4d-quaternion-spatial-ai-architecture`)
-Drives self-synchronizing communication and frame-rate inference via single-clock cyclic division ($C_n$). Encodes and condenses signals or spatial invariants onto the base space $S^2$ ($P_1$) while isolating carrier phase or viewpoint rotation into $S^1$ fibers ($P_2$ apoptosis), unifying communication and intelligence on the exact same algebraic engine.
-単一クロックの巡回分周（$C_n$）により、自己同期通信とフレームレート推論を駆動します。信号や空間不変量を底空間 $S^2$（$P_1$）へ符号化・凝縮し、搬送波位相や視点回転を $S^1$ ファイバー（$P_2$ のアポトーシス）へ分離することで、通信と知能を同一の代数エンジンで統合します。
+**Layer 5: Atomic Periodicity & Closed Electron Shells (`F4-24Cell-Periodic-Element-Model`)**
+Derives atomic periodicity, closed electron shells, and chemical reactivity from $D_4$ triality and the synthesis of 8-cell ($P_1$) and 16-cell ($P_2$) Hurwitz integer units into the $F_4$ 24-cell under cyclic frame rate $C_n$.
 
-#### Layer 8: Higher-Order Phase Coupling & Global Resonance
-#### 第8層：高次位相結合と大域的共鳴 (`Higher-Order-Phase-Coupling`)
-Globally synchronizes coupled multi-oscillator networks through harmonic $C_n$ sub-cycles. Preserves the topological linking numbers between $S^3$ Hopf fibers ($P_1$) invariant against local phase fluctuations ($P_2$).
-調和的な $C_n$ サブサイクルを介して、多体結合発振器ネットワークを大域同期させます。局所的な位相揺らぎ（$P_2$）に対して、$S^3$ ホップ・ファイバー間のトポロジカルなリンク数（$P_1$）を不変に保ちます。
+**第5層：原子周期性と電子閉殻構造 (`F4-24Cell-Periodic-Element-Model`)**
+D₄ トライアリティおよび正8胞体（P₁）と正16胞体（P₂）のフルヴィッツ整数単元が F₄ 正24胞体へと統合される幾何学と巡回フレームレート Cₙ から、元素周期律・電子閉殻・化学反応性を導出します。
 
-#### Layer 9: Quantum Interference, Measurement & Quantum Eraser
-#### 第9層：量子干渉・観測・量子消去 (`Discrete-Phase-Averaging-Quantum-Interference`)
+---
+
+**Layer 6: Nuclear Fusion Chain & Neutrino Phase (`Discrete-PP-Chain-Neutrino-Phase-Model`)**
+Quantizes each stage of the proton–proton chain reaction (pp-chain) as discrete phase-locking steps. Retains bound nuclear energy in $P_1$ while formulating neutrino oscillations as bare principal ideals rotating in the $P_2$ phase residual.
+
+**第6層：核融合連鎖とニュートリノ位相 (`Discrete-PP-Chain-Neutrino-Phase-Model`)**
+陽子-陽子連鎖反応（ppチェイン）の各段階を離散的な位相ロック・ステップとして量子化します。束縛核エネルギーを P₁ に保持しつつ、ニュートリノ振動を P₂ 位相残差の中で回転する裸の単項イデアルとして定式化します。
+
+---
+
+**Layer 7: Rotating Black Holes & Event Horizons (`Rotating-Black-Hole-Geometric-Map`)**
+Defines frame-dragging around the rotational axis as discrete angular steps. Maps interior $S^3$ Clifford parallels ($P_1$) across the event horizon boundary onto exterior $S^2$ radiation and jets ($P_2$).
+
+**第7層：回転ブラックホールと事象の地平面 (`Rotating-Black-Hole-Geometric-Map`)**
+回転軸まわりの慣性系引きずり（フレーム・ドラッギング）を離散角度ステップとして規定します。内部の S³ クリフォード平行線（P₁）を、事象の地平面境界越しに外部の S² 放射・ジェット（P₂）へと写像します。
+
+---
+
+**Layer 8: Ascending Hopf Winding & Critical Medium Topology (`Hopf-Wound-E8-Phase-Coupling-Topology`)**
+Formulates ascending phase-coupling topology via Hopf fibration winding ($S^1 \hookrightarrow S^3 \to S^2 / S^7$), $P_2$ residue condensation into the $K=0$ critical medium ($\mathrm{H_2O} \cong \tilde{E}_8$), holographic $A_4$ seeds, and local finite $E_8$ re-emergence.
+
+**第8層：ホップ巻き付き位相結合と臨界媒質トポロジー (`Hopf-Wound-E8-Phase-Coupling-Topology`)**
+ホップ束の巻き付き（S¹ ↪ S³ → S² / S⁷）による昇順位相結合トポロジー、P₂ 残差が K = 0 臨界媒質（H₂O ≅ Ẽ₈）へ凝縮する過程、ホログラフィック A₄ 種子、および局所有限 E₈ の再創発を定式化します。
+
+---
+
+**Layer 9: Higher-Order Phase Coupling & Global Resonance (`Higher-Order-Phase-Coupling`)**
+Globally synchronizes coupled multi-oscillator networks through harmonic $C_n$ sub-cycles. Preserves the topological linking number between $S^3$ Hopf fibers ($P_1$) invariant against local phase fluctuations ($P_2$).
+
+**第9層：高次位相結合と大域的共鳴 (`Higher-Order-Phase-Coupling`)**
+調和的な Cₙ サブサイクルを介して、多体結合発振器ネットワークを大域同期させます。局所的な位相揺らぎ（P₂）に対して、S³ ホップ・ファイバー間のトポロジカルなリンク数を不変に保ちます。
+
+---
+
+**Layer 10: Quantum Interference, Measurement & Quantum Eraser (`Discrete-Phase-Averaging-Quantum-Interference`)**
 Averages discrete phase rotations over $C_n$ steps to generate moiré interference fringes. Formulates which-path measurement as $P_2$ apoptosis (interference collapse) and the quantum eraser as the reconstruction of $\pm 45^\circ$ orthogonal projections.
-$C_n$ ステップ上の離散位相回転を平均化し、モアレ干渉縞を生成します。経路観測（which-path）を $P_2$ のアポトーシス（干渉消失）として、また量子消去（quantum eraser）を $\pm 45^\circ$ の直交射影の再構成として定式化します。
 
-#### Layer 10: Discrete Topological Fluid Dynamics & Orthogonal Thermal Discretization
-#### 第10層：離散トポロジカル流体力学と直交熱離散化（`Discrete-Topological-Fluid-Dynamics`）**
-Applies non-crystallographic $H_4$ (600-cell) Hopf fibration ($S^1 \hookrightarrow S^3 \to S^2$) and cyclic frame rate $C_{10}$ phase-locking to macroscopic fluids and confined plasmas. Locks global vortex/magnetic helicity onto 12 linked $C_{10}$ fibers ($P_1$) while condensing expelled thermal and turbulent residuals ($P_2$) via PLL feedback into discrete harmonic peaks and localized spatial nodes for direct phase-to-electric energy recovery. 正600胞体（$H_4$）の非結晶対称性とホップ束（$S^1 \hookrightarrow S^3 \to S^2$）、および単一クロック巡回分周 $C_{10}$ を巨視的流体と磁場閉じ込めプラズマへ適用します。12本の絡み合う $C_{10}$ ファイバー軌道に大域的ヘリシティ（$P_1$）を位相ロックし、直交補空間（$P_2$）へ排出される熱・乱流エネルギーをPLL結合によって単一の離散高調波スペクトルおよび局在空間ノードへと凝縮させ、直交面からの直接電力回収を実現します。
+**第10層：量子干渉・観測・量子消去 (`Discrete-Phase-Averaging-Quantum-Interference`)**
+Cₙ ステップ上で離散位相回転を平均化し、モアレ干渉縞を生成します。経路観測（which-path）を P₂ のアポトーシス（干渉消失）として、また量子消去（quantum eraser）を ±45° の直交射影の再構成として定式化します。
+
+---
+
+**Layer 11: Discrete Topological Fluid Dynamics & Orthogonal Thermal Discretization (`Discrete-Topological-Fluid-Dynamics`)**
+Applies non-crystallographic $H_4$ (600-cell) Hopf fibration ($S^1 \hookrightarrow S^3 \to S^2$) and cyclic frame rate $C_n$ phase-locking to macroscopic fluids and confined plasmas. Locks global vortex/magnetic helicity onto 12 linked $C_{10}$ fibers ($P_1$) while condensing expelled thermal and turbulent residuals ($P_2$) via PLL feedback into discrete harmonic peaks and localized spatial nodes.
+
+**第11層：離散トポロジカル流体力学と直交熱離散化 (`Discrete-Topological-Fluid-Dynamics`)**
+正600胞体（H₄）の非結晶対称性とホップ束（S¹ ↪ S³ → S²）、および巡回フレームレート Cₙ の位相ロックを巨視的流体と磁場閉じ込めプラズマへ適用します。12本の絡み合う C₁₀ ファイバー軌道に大域的渦度・磁気ヘリシティ（P₁）をロックし、直交補空間（P₂）へ排出される熱・乱流エネルギーをPLLフィードバックにより離散調和ピークと局在空間ノードへ凝縮させます。
+
+---
+
+**Layer 12: Solar System Orthogonal Projection & Barycentric Apoptosis (`Solar-System-Orthogonal-Projection-Architecture`)**
+Derives the non-metric algebraic architecture of the Solar System from $F_4$ 24-cell orthogonal decomposition ($P_1 + P_2 = 1$), barycentric boundary apoptosis, outer boundary orthogonal axis transitions, and solar Hopf bundle $A_4$ rewind hierarchies synchronized over cyclic frame rate $C_n$.
+
+**第12層：太陽系直交射影アーキテクチャと重心アポトーシス (`Solar-System-Orthogonal-Projection-Architecture`)**
+F₄ 正24胞体の直交分解（P₁ + P₂ = 1）、共通重心境界におけるアポトーシス、外縁境界の直交軸遷移、および巡回フレームレート Cₙ に同期した太陽ホップ束の A₄ リワインド階層から、計量を使わない純粋代数モデルとして太陽系構造を導出します。
+
+---
+
+**Layer 13: Dimensional Descent, Geometric Play & Morphogenesis (`Dimensional-Descent-And-Geometric-Play`)**
+Explains 3D structural diversity, quantum fluctuation, orbital eccentricity, and biological morphogenesis (strictly flowering plants and butterflies) as the non-metric geometric play arising from dimensional descent, $C_n$ rounding, and orthogonal projection ($P_1 + P_2 = 1$).
+
+**第13層：次元降下と幾何学的遊戯・形態形成 (`Dimensional-Descent-And-Geometric-Play`)**
+3次元空間の多様性、量子揺らぎ、軌道離心率、および生命の形態形成（花植物と蝶に限定）を、次元降下・Cₙ 丸め込み・直交射影（P₁ + P₂ = 1）から生じる計量なき幾何学的遊戯（Geometric Play）として統合的に説明します。
+
+---
+
+**Layer 14: 4D Spatial Modulation & Spatial AI Architecture (`4d-quaternion-spatial-modulation` / Companion: `4d-quaternion-spatial-ai-architecture`)**
+Drives self-synchronizing communication and frame-rate inference via single-clock cyclic division ($C_n$). Encodes and condenses spatial invariants onto the base space $S^2$ ($P_1$) while isolating carrier phase or viewpoint rotation into $S^1$ fibers ($P_2$ apoptosis), unifying communication and intelligence on the exact same algebraic engine.
+
+**第14層：4次元空間変調と空間AIアーキテクチャ (`4d-quaternion-spatial-modulation` / Companion: `4d-quaternion-spatial-ai-architecture`)**
+単一クロックの巡回分周（Cₙ）により、自己同期通信とフレームレート推論を駆動します。信号や空間不変量を底空間 S²（P₁）へ符号化・凝縮し、搬送波位相や視点回転を S¹ ファイバー（P₂ のアポトーシス）へ分離することで、通信と知能を同一の代数エンジンで統合します。
 
 ---
 
