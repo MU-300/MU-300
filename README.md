@@ -181,7 +181,7 @@ Defines frame-dragging around the rotational axis as discrete angular steps. Map
 Formulates ascending phase-coupling topology via Hopf fibration winding ($S^1 \hookrightarrow S^3 \to S^2 / S^7$), $P_2$ residue condensation into the $K=0$ critical medium ($\mathrm{H_2O} \cong \tilde{E}_8$), holographic $A_4$ seeds, and local finite $E_8$ re-emergence.
 
 **第8層：ホップ巻き付き位相結合と臨界媒質トポロジー ([`Hopf-Wound-E8-Phase-Coupling-Topology`](https://github.com/MU-300/Hopf-Wound-E8-Phase-Coupling-Topology))**  
-ホップ束の巻き付き（S¹ ↪ S³ → S² / S⁷）による昇順位相結合トポロジー、P₂ 残差が K = 0 臨界媒質（H₂O ≅ Ẽ₈）へ凝縮する過程、ホログラフィック A₄ 種子、および局所有限 E₈ の再創発を定式化します。
+ホップ束の巻き付き（S¹ → S³ → S² / S⁷）による昇順位相結合トポロジー、P₂ 残差が K = 0 臨界媒質（H₂O ≅ Ẽ₈）へ凝縮する過程、ホログラフィック A₄ 種子、および局所有限 E₈ の再創発を定式化します。
 
 ---
 
@@ -205,7 +205,7 @@ Cₙ ステップ上で離散位相回転を平均化し、モアレ干渉縞を
 Applies non-crystallographic $H_4$ (600-cell) Hopf fibration ($S^1 \hookrightarrow S^3 \to S^2$) and cyclic frame rate $C_n$ phase-locking to macroscopic fluids and confined plasmas. Locks global vortex/magnetic helicity onto 12 linked $C_{10}$ fibers ($P_1$) while condensing expelled thermal and turbulent residuals ($P_2$) via PLL feedback into discrete harmonic peaks and localized spatial nodes.
 
 **第11層：離散トポロジカル流体力学と直交熱離散化 ([`Discrete-Topological-Fluid-Dynamics`](https://github.com/MU-300/Discrete-Topological-Fluid-Dynamics))**  
-正600胞体（H₄）の非結晶対称性とホップ束（S¹ ↪ S³ → S²）、および巡回フレームレート Cₙ の位相ロックを巨視的流体と磁場閉じ込めプラズマへ適用します。12本の絡み合う C₁₀ ファイバー軌道に大域的渦度・磁気ヘリシティ（P₁）をロックし、直交補空間（P₂）へ排出される熱・乱流エネルギーをPLLフィードバックにより離散調和ピークと局在空間ノードへ凝縮させます。
+正600胞体（H₄）の非結晶対称性とホップ束（S¹ → S³ → S²）、および巡回フレームレート Cₙ の位相ロックを巨視的流体と磁場閉じ込めプラズマへ適用します。12本の絡み合う C₁₀ ファイバー軌道に大域的渦度・磁気ヘリシティ（P₁）をロックし、直交補空間（P₂）へ排出される熱・乱流エネルギーをPLLフィードバックにより離散調和ピークと局在空間ノードへ凝縮させます。
 
 ---
 
