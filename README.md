@@ -36,8 +36,6 @@ The validity of this framework is evaluated solely by its discrete algebraic con
   （**直交アポトーシスと位相相殺：** 余剰自由度の $P_2$ への排出条件、および $C_n$ サンプリング下における離散干渉・相殺パターン）
 * **Cross-Scale Isomorphism:** Self-similar structural correspondence across distinct physical and informational hierarchies without dimensional rescaling.
   （**階層間同型性：** 次元の再スケーリングを介さない、異なる物理・情報階層間での自己相似的な構造対応）
-## Unified Architecture Overview / 全体の一貫性と統一原理
-
 
 ## Foundational Contrast: Static $U(1)$ Gauge vs. Dynamic $C_n$ Drive
 ## 根源的対比：静的な $U(1)$ ゲージ対称性 vs. 動的な $C_n$ 駆動源
