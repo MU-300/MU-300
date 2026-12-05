@@ -38,9 +38,6 @@ The validity of this framework is evaluated solely by its discrete algebraic con
   （**階層間同型性：** 次元の再スケーリングを介さない、異なる物理・情報階層間での自己相似的な構造対応）
 ## Unified Architecture Overview / 全体の一貫性と統一原理
 
-All nine repositories in this project are governed by a single discrete algebraic mechanism: orthogonal projection ($P_1 + P_2 = 1,\; P_1 P_2 = 0$) operating under a fundamental cyclic frame rate ($C_n$), without continuous clocks or metric rulers. Across every scale—from discrete time, Higgs lattice locking, cosmic phase transitions, particle generations, solar fusion, and rotating black holes to wireless signal modulation, spatial AI, higher-order phase-coupling topology, and discrete phase-averaging quantum interference—the same dual process repeats: condensing symmetry into a closed principal ideal ($P_1$) while ejecting residual degrees of freedom as orthogonal exhaust ($P_2$, structural apoptosis). In particular, the fundamental concept of the cyclic frame rate $C_n$ and the emergence of interference fringes as sampling afterimages are explicitly formulated and numerically simulated in White Paper #9 (*Discrete-Phase-Averaging-Quantum-Interference*).
-
-本プロジェクトの9つのリポジトリは、すべて同一の離散代数メカニズム――基本フレームレート $C_n$ のもとでの直交射影（ $P_1 + P_2 = 1,\; P_1 P_2 = 0$ ）――によって貫かれています。離散時間・ヒッグス格子から宇宙相転移、素粒子、太陽核融合、回転ブラックホール、空間変調・空間AI、高次位相結合トポロジー、そして離散位相平均化による量子干渉に至るあらゆる階層において、**「対称性を閉じた単項イデアル（ $P_1$ ）へ回収・凝縮する作用」と「余剰自由度を直交補空間（ $P_2$ ）へアポトーシス排出する作用」**が自己相似的に繰り返されます。特に、基本フレームレート $C_n$ の概念およびサンプリング残像としての干渉縞の創発については、第9番の白書（*Discrete-Phase-Averaging-Quantum-Interference*）にて定式化および数値シミュレーション検証を行っています。
 
 ## Foundational Contrast: Static $U(1)$ Gauge vs. Dynamic $C_n$ Drive
 ## 根源的対比：静的な $U(1)$ ゲージ対称性 vs. 動的な $C_n$ 駆動源
