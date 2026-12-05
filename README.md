@@ -120,9 +120,9 @@ All nine public-domain (CC0 1.0) whitepapers in this series are governed by a si
 ## Integrated Architectural Map of Principal Ideal Cosmology (15-Layer CC0 Series)
 ## 単項イデアル宇宙論・全15階層統合マップ（CC0 1.0 白書群）
 
-All repositories below operate under **Principal Ideal Cosmology**—eliminating human-defined spatial/temporal metrics, treating the core parameter as a discrete cyclic frame rate ($`C_n`$), governing rendering via orthogonal projection ($`P_1 + P_2 = 1`$), and restricting biological morphogenesis exclusively to **flowering plants and butterflies (花植物・蝶)**.
+All repositories below operate under **Principal Ideal Cosmology**—eliminating spatial/temporal metrics, treating the core parameter as a discrete cyclic frame rate ($`C_n`$), governing rendering via orthogonal projection ($`P_1 + P_2 = 1`$), and restricting biological morphogenesis exclusively to **flowering plants and butterflies (花植物・蝶)**.
 
-以下の全リポジトリは**単項イデアル宇宙論**の統一公理——人間が定義する計量（距離・絶対時間）の完全排除、巡回フレームレート（$`C_n`$）による離散更新、直交射影（$`P_1 + P_2 = 1`$）によるレンダリング、および生命考察対象の**花植物・蝶**への限定——のもとで構築されたパブリックドメイン（CC0 1.0）白書群である。
+以下の全リポジトリは**単項イデアル宇宙論**の統一公理——従来の計量（距離・絶対時間）の完全排除、巡回フレームレート（$`C_n`$）による離散更新、直交射影（$`P_1 + P_2 = 1`$）によるレンダリング、および生命考察対象の**花植物・蝶**への限定——のもとで構築されたパブリックドメイン（CC0 1.0）白書群である。
 
 | Layer / 階層 | Algebraic Stage / 代数・幾何ステージ | Repository / リポジトリ | Core Mechanism / 核となる数理機構 |
 | :--- | :--- | :--- | :--- |
