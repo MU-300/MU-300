@@ -16,7 +16,7 @@
 
 ### 1. Axiom of Dimensionlessness & Metric-Free Formulation (無次元性および計量排除の公理)
 All algebraic operations in this framework—specifically cyclic frame-rate rotation ($C_n$) and orthogonal projection ($P_1 + P_2 = 1, \; P_1 P_2 = 0$)—are strictly defined over **dimensionless, metric-free algebraic structures**. This architecture does not incorporate external physical units (e.g., SI units such as meters, seconds, kilograms, or joules), continuous spacetime metrics, or empirical dimensional constants.
-本体系におけるすべての代数的演算――すなわち基本フレームレート $C_n$ における離散回転および直交射影（$P_1 + P_2 = 1, \; P_1 P_2 = 0$）――は、**物理単位や連続時空の計量を一切排除した純粋な無次元構造**の上で厳密に定義される。メートル、秒、キログラム、ジュールなどの外部計量単位や経験的な次元付き物理定数は本公理系に含まれない。
+本体系におけるすべての代数的演算――すなわち基本フレームレート $C_n$ における離散回転および直交射影（ $P_1 + P_2 = 1, \; P_1 P_2 = 0$ ）――は、**物理単位や連続時空の計量を一切排除した純粋な無次元構造**の上で厳密に定義される。メートル、秒、キログラム、ジュールなどの外部計量単位や経験的な次元付き物理定数は本公理系に含まれない。
 
 ### 2. Post-Hoc Nature of Physical Scales (物理的スケールの事後性)
 Dimensional quantities (length, time, mass, energy) are neither axioms nor derived outputs of this model. Rather, physical scales are *post-hoc* interpretive labels assigned only when an external observer introduces a reference yardstick. Consequently, quantitative fitting to dimensional experimental values is explicitly **out of scope**.
@@ -88,7 +88,7 @@ Rather than treating $P_2$ as a mere mathematical remainder, this architecture e
    $C_n$ の各離散位相ステップが $S^3$ 上の巡回回転を駆動し、静的な $U(1)$ ゲージ冗長性を能動的な同期クロックへと置き換えます。
 2. **Reflection-to-Projection Loop / 鏡映から射影への循環ループ**
    Inside $P_2$, successive Coxeter reflections generate recursive dimensional depth (bulk geometry), while algebraic folding and apoptosis compress surplus degrees of freedom back onto the principal ideal boundary $P_1$ ($S^2$).
-   $P_2$ 内部では、連続的なコクセター鏡映が再帰的な次元の奥行き（バルク幾何学）を生成する一方、代数的な折り畳みとアポトーシスが余剰自由度を底空間の単項イデアル境界 $P_1$（ $S^2$ ）へと射影圧縮します。
+   $P_2$ 内部では、連続的なコクセター鏡映が再帰的な次元の奥行き（バルク幾何学）を生成する一方、代数的な折り畳みとアポトーシスが余剰自由度を底空間の単項イデアル境界 $P_1$ （ $S^2$ ）へと射影圧縮します。
 3. **Singularity-Free Holographic Closure / 特異点のないホログラフィック閉包**
    Because $P_1$ and $P_2$ remain linked as base and fiber of a Hopf fibration ($P_1 + P_2 = 1$), low-dimensional observables ($S^2$) stay globally anchored to 4D quaternionic fibers ($S^3$), preventing coordinate singularities across all scale transitions.
    $P_1$ と $P_2$ がホップ束の底空間とファイバーとして結びついているため（ $P_1 + P_2 = 1$ ）、低次元の観測量（ $S^2$ ）は常に4次元四元数ファイバー（ $S^3$ ）へ大域的に係留され、あらゆるスケール相転移を通じて座標特異点を排除します。
@@ -98,24 +98,24 @@ Rather than treating $P_2$ as a mere mathematical remainder, this architecture e
 
 All nine public-domain (CC0 1.0) whitepapers in this series are governed by a single, scale-free algebraic mechanism: **orthogonal projector decomposition** ($P_1 + P_2 = 1,\ P_1 P_2 = 0$) driven by a **cyclic base frame rate** ($C_n$) and anchored in **Hopf fibration geometry** ($S^1 \hookrightarrow S^3 \to S^2$). Across every domain—from discrete time and fundamental interactions to spatial modulation, spatial AI, and quantum interference—structural invariants are condensed into the principal ideal ($P_1$), while surplus degrees of freedom are expelled into the orthogonal complement ($P_2$).
 
-本シリーズで公開している9つのパブリックドメイン（CC0 1.0）白書は、すべて単一のスケールフリーな代数機構によって貫かれています。その核となるのは、**巡回フレームレート（$C_n$）**のもとでの**直交射影分解（$P_1 + P_2 = 1,\ P_1 P_2 = 0$）**と、**ホップ束幾何学（$S^1 \hookrightarrow S^3 \to S^2$）**です。離散時間や基礎相互作用から、空間変調、空間AI、量子干渉に至るまで、あらゆる階層において構造的不変量は単項イデアル（$P_1$）へと凝縮され、余剰な自由度は直交補空間（$P_2$）へと自発的に排出・分離されます。
+本シリーズで公開している9つのパブリックドメイン（CC0 1.0）白書は、すべて単一のスケールフリーな代数機構によって貫かれています。その核となるのは、**巡回フレームレート（ $C_n$ ）**のもとでの**直交射影分解（ $P_1 + P_2 = 1,\ P_1 P_2 = 0$ ）**と、**ホップ束幾何学（ $S^1 \hookrightarrow S^3 \to S^2$ ）**です。離散時間や基礎相互作用から、空間変調、空間AI、量子干渉に至るまで、あらゆる階層において構造的不変量は単項イデアル（ $P_1$ ）へと凝縮され、余剰な自由度は直交補空間（ $P_2$ ）へと自発的に排出・分離されます。
 
 ---
 
 ### Core Axiomatic Invariants Across All Layers
 ### 全階層を貫く3つの公理的不変量
 
-1. **Scale-Free & Unitless ($C_n$ over Continuous Time $t$) / スケールフリー・無単位（連続時間 $t$ ではなく巡回フレームレート $C_n$）**
+1. **Scale-Free & Unitless ($C_n$ over Continuous Time $t$) / スケールフリー・無単位（連続時間 $t$ ではなく巡回フレームレート $C_n$ ）**
    No metric units (meters, seconds, kilograms) are presupposed. All dynamics emerge purely from cyclic order $n$ and algebraic ratios.
    計量単位（メートル、秒、キログラムなどの長さ・時間・質量）は一切前提としません。すべてのダイナミクスは、巡回位数 $n$ と代数的な比率のみから創発します。
 
-2. **Orthogonal Projection ($P_1 + P_2 = 1,\ P_1 P_2 = 0$) / 直交射影分解（$P_1 + P_2 = 1,\ P_1 P_2 = 0$）**
+2. **Orthogonal Projection ($P_1 + P_2 = 1,\ P_1 P_2 = 0$) / 直交射影分解（ $P_1 + P_2 = 1,\ P_1 P_2 = 0$ ）**
    Every observation, physical transition, or cognitive abstraction is unified as an idempotent split between structural condensation ($P_1$) and spontaneous elimination/apoptosis of surplus degrees of freedom ($P_2$).
-   すべての観測、物理遷移、認知的抽象化は、構造の凝縮（$P_1$）と余剰自由度の自発的消去・アポトーシス（$P_2$）による冪等分解として統一的に記述されます。
+   すべての観測、物理遷移、認知的抽象化は、構造の凝縮（ $P_1$ ）と余剰自由度の自発的消去・アポトーシス（ $P_2$ ）による冪等分解として統一的に記述されます。
 
-3. **Hopf Fiber Preservation ($S^1 \hookrightarrow S^3 \to S^2$) / ホップ・ファイバーの保存（$S^1 \hookrightarrow S^3 \to S^2$）**
+3. **Hopf Fiber Preservation ($S^1 \hookrightarrow S^3 \to S^2$) / ホップ・ファイバーの保存（ $S^1 \hookrightarrow S^3 \to S^2$ ）**
    Apparent 3D/2D observables (base space $S^2$) remain globally anchored to 4D quaternionic rotational fibers ($S^3$), eliminating coordinate singularities across all nine domains.
-   見かけの3次元・2次元観測量（底空間 $S^2$）は、常に4次元四元数の回転ファイバー（$S^3$）へ大域的に係留されています。これにより、全9領域を通じて座標特異点（ジンバルロックや発散）が排除されます。
+   見かけの3次元・2次元観測量（底空間 $S^2$ ）は、常に4次元四元数の回転ファイバー（ $S^3$ ）へ大域的に係留されています。これにより、全9領域を通じて座標特異点（ジンバルロックや発散）が排除されます。
 
 ---
 
