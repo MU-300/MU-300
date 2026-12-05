@@ -95,8 +95,6 @@ Rather than treating $P_2$ as a mere mathematical remainder, this architecture e
    Because $P_1$ and $P_2$ remain linked as base and fiber of a Hopf fibration ($P_1 + P_2 = 1$), low-dimensional observables ($S^2$) stay globally anchored to 4D quaternionic fibers ($S^3$), preventing coordinate singularities across all scale transitions.
    $P_1$ と $P_2$ がホップ束の底空間とファイバーとして結びついているため（ $P_1 + P_2 = 1$ ）、低次元の観測量（ $S^2$ ）は常に4次元四元数ファイバー（ $S^3$ ）へ大域的に係留され、あらゆるスケール相転移を通じて座標特異点を排除します。
 
-## Unified Architecture Map: The 9 CC0 Whitepapers
-## 統一アーキテクチャ全体マップ：9つのCC0白書シリーズ
 
 All nine public-domain (CC0 1.0) whitepapers in this series are governed by a single, scale-free algebraic mechanism: **orthogonal projector decomposition** ($P_1 + P_2 = 1,\ P_1 P_2 = 0$) driven by a **cyclic base frame rate** ($C_n$) and anchored in **Hopf fibration geometry** ($S^1 \hookrightarrow S^3 \to S^2$). Across every domain—from discrete time and fundamental interactions to spatial modulation, spatial AI, and quantum interference—structural invariants are condensed into the principal ideal ($P_1$), while surplus degrees of freedom are expelled into the orthogonal complement ($P_2$).
 
