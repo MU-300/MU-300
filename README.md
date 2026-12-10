@@ -14,7 +14,7 @@
 
 ### Foundational Projection Pipeline ($S^7 \to S^3 \to S^2$) / 非空間的射影の3層アニメーション白書
 
-* ▶ **[Explore the Non-Spatial Projection Pipeline (S⁷ → S³ → S²) & 3-Layer Cyclic Animations](https://github.com/MU-300/Non-Spatial-Projection-S3-S2-Geometry)** <i>(Eliminating naive spatial realism via Hurwitz closure: $S^7$ non-associative drive source in $K=0$ affine $\tilde{E}_8$, $S^3$ associative crystalline gear, and Hopf base $S^2$ rendering $2+1=3\mathrm{D}$ space / フルヴィッツの閉包により空間的実在を排除し、$S^7$ 駆動源 $\to S^3$ 結晶歯車 $\to S^2$ 観測者の座から3次元連続巡回アニメーション白書)</i>
+* ▶ **[Explore the Non-Spatial Projection Pipeline (S⁷ → S³ → S²) & 3-Layer Cyclic Animations](https://github.com/MU-300/Non-Spatial-Projection-S3-S2-Geometry)** <i>(Eliminating naive spatial realism via Hurwitz closure: $S^7$ non-associative drive source in $K=0$ affine $\tilde{E}_8$, $S^3$ associative crystalline gear, and Hopf base $S^2$ rendering $2+1=3\mathrm{D}$ space / フルヴィッツの閉包により空間的実在を排除し、 $S^7$  駆動源 $\to S^3$ 結晶歯車 $\to S^2$ 観測者の座から3次元連続巡回アニメーション白書)</i>
 
 ### Empirical Quotient Space Model ($W / W_J$) / 実物鏡映と剰余空間の創発モデル
 
