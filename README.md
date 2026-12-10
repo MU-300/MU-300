@@ -12,12 +12,14 @@
 ***[▶ Launch 24-Cell (16 + 8) 4D Interactive Visualizer](https://mu-300.github.io/MU-300/24_16_8_4d.html)**
   <br><i>(Interactive 4D projection of the 24-cell decomposing into 8 pure integer units $`Q_8`$ and 16 half-integer units, with chiral isoclinic rotation controls)</i>
 
-### Foundational Projection Pipeline ( $`S^7 \to S^3 \to S^2`$) / 非空間的射影の3層アニメーション白書
+### Foundational Projection Pipeline ($S^7 \to S^3 \to S^2$) / 非空間的射影の3層アニメーション白書
 
-* ▶ **[Explore the Non-Spatial Projection Pipeline ($S^7 \to S^3 \to S^2$) & 3-Layer Cyclic Animations](https://github.com/MU-300/Non-Spatial-Projection-S3-S2-Geometry)** *(Eliminating naive spatial realism via Hurwitz closure: $S^7$ non-associative drive source in $K=0$ affine $\tilde{E}_8$, $S^3$ associative crystalline gear, and Hopf base $S^2$ rendering $2+1=3\mathrm{D}$ space / フルヴィッツの閉包により空間的実在を排除し、$S^7$ 駆動源 $\to S^3$ 結晶歯車 $\to S^2$ 観測者の座から3次元連続巡回アニメーション白書)*
+* ▶ **[Explore the Non-Spatial Projection Pipeline (S⁷ → S³ → S²) & 3-Layer Cyclic Animations](https://github.com/MU-300/Non-Spatial-Projection-S3-S2-Geometry)** <i>(Eliminating naive spatial realism via Hurwitz closure: $S^7$ non-associative drive source in $K=0$ affine $\tilde{E}_8$, $S^3$ associative crystalline gear, and Hopf base $S^2$ rendering $2+1=3\mathrm{D}$ space / フルヴィッツの閉包により空間的実在を排除し、$S^7$ 駆動源 $\to S^3$ 結晶歯車 $\to S^2$ 観測者の座から3次元連続巡回アニメーション白書)</i>
+
 ### Empirical Quotient Space Model ($W / W_J$) / 実物鏡映と剰余空間の創発モデル
 
-* ▶**[Explore Discrete Reflection Geometry & Quotient Space Emergence ( $W / W_J$ )](https://github.com/MU-300/Discrete-Reflection-Quotient-Space)** *(Physical  $B_3$  trihedral mirror verification of orthogonal projection  $P_1 + P_2 = 1$ , unifying local asymmetry with global symmetry and simultaneous particle–galaxy emergence from a single dimensionless reflection space / 直交射影と実物  $B_3$  三角錐ミラーによる剰余空間   $W / W_J$  の検証。局所的非対称性と大域的対称性の反転、および単一鏡映空間からの粒子・銀河の同時創発モデル)*  
+* ▶ **[Explore Discrete Reflection Geometry & Quotient Space Emergence (W / W_J)](https://github.com/MU-300/Discrete-Reflection-Quotient-Space)** <i>(Physical $B_3$ trihedral mirror verification of orthogonal projection $P_1 + P_2 = 1$, unifying local asymmetry with global symmetry and simultaneous particle–galaxy emergence from a single dimensionless reflection space / 直交射影と実物 $B_3$ 三角錐ミラーによる剰余空間 $W / W_J$ の検証。局所的非対称性と大域的対称性の反転、および単一鏡映空間からの粒子・銀河の同時創発モデル)</i>
+
 ---
 ## Scope & Axiomatic Boundaries / 適用範囲および公理的境界
 
