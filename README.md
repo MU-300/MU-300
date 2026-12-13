@@ -102,9 +102,11 @@ All nine public-domain (CC0 1.0) whitepapers in this series are governed by a si
 
 本シリーズで公開している9つのパブリックドメイン（CC0 1.0）白書は、すべて単一のスケールフリーな代数機構によって貫かれています。その核となるのは、**巡回フレームレート（ $`C_n `$ ）** のもとでの**直交射影分解（ $` P_1 + P_2 = 1,\ P_1 P_2 = 0 `$ ）** と、**ホップ束幾何学（ $` S^1 \hookrightarrow S^3 \to S^2 `$ ）** です。離散時間や基礎相互作用から、空間変調、空間AI、量子干渉に至るまで、あらゆる階層において構造的不変量は単項イデアル（ $` P_1 `$ ）へと凝縮され、余剰な自由度は直交補空間（ $` P_2`$ ）へと自発的に排出・分離されます。
 
----
+> **最新検証リポジトリの参照 / Reference to the Latest Verification Repository:**
+> * **[`Hopf-Generation-from-A1-Reflection`](https://github.com/MU-300/Hopf-Generation-from-A1-Reflection)** — 最小鏡映生成元 $A_1$ と離散周期 $C_{10}$ から、正600胞体（$2I$・120単元）の12本の10角形軌道（$12 \times 10 = 120$）が生成され、右側セクター（$P_2$・$\{5/2\}$）のキラルひずみによる**位相折り畳み（丸め込み）と位相再展開（巻き戻し）**が生じる数理導出およびPython数値検証コードを公開しています。
+> * **[`Hopf-Generation-from-A1-Reflection`](https://github.com/MU-300/Hopf-Generation-from-A1-Reflection)** — Provides the algebraic derivation and numerical verification code showing how the minimal reflection generator $A_1$ and discrete period $C_{10}$ partition the 120 units ($2I$) into 12 decagonal fibers ($12 \times 10 = 120$), driving the bidirectional cycle of **Phase Folding (rolling-up)** and **Phase Unfolding (unwinding)** via chiral distortion in the right sector ($P_2$, $\{5/2\}$).
 
-### Core Axiomatic Invariants Across All Layers
+### 3. Core Axiomatic Invariants Across All Layers
 ### 全階層を貫く3つの公理的不変量
 
 1.**Scale-Free & Unitless ( $`C_n `$ over Continuous Time $` t `$ ) / スケールフリー・無単位（連続時間 $` t `$ ではなく巡回フレームレート $` C_n`$ ）**
