@@ -121,8 +121,8 @@ All nine public-domain (CC0 1.0) whitepapers in this series are governed by a si
 **[日本語]** 背景計量（ $g_{\mu\nu}$ ）や人為的なコンパクト化を伴う連続多様体上でボトムアップ型の統一理論を組み立てるのではなく、本体系は基本フレームレート $C_n$ と結合した入れ子状の直交射影フィルトレーション（ $P_1^{(8)} \supset P_1^{(4)} \supset P_1^{(3)} \supset P_1^{(2)} \supset P_1^{(0)} = 0$ ）をトップダウンに確立する。すべての階層において、単一の射影遷移演算子 $\mathcal M_n^{(k)} = P_1^{(k)} U_n P_1^{(k)}$ が対称凝縮（重力 $G_{ij}^{(k)}$ ）と反対称位相ねじれ（電磁気 $F_{ij}^{(k)}$ ）へと自然にデカルト分解されるため、階層ごとのテンソル再定義や人為的な $8\text{D} \to 4\text{D}$ コンパクト化は一切不要である。従来の各種統一論（GUT、カルツァ＝クライン理論、ホログラフィック原理、量子重力理論）はこのカスケードの部分断面に相当し、時空特異点の問題は離散代数的アポトーシス（ $P_1 \to 0 \implies \mathcal M_n \to 0$ ）によって滑らかに解消される。
 
 >* **Reference Repository / 参照リポジトリ:**  
- > [`MU-300/Hierarchical-Projection-Unification`](https://github.com/MU-300/Hierarchical-Projection-Unification)  
- > *Dimensional reduction cascade (8D to 0D) via nested orthogonal projections ( $P_1 + P_2 = I$ ) and cyclic frame transitions ( $C_n$ ), encompassing GUT, Kaluza-Klein, holography, and singularity resolution without spacetime metrics. (CC0 1.0)*
+ [`MU-300/Hierarchical-Projection-Unification`](https://github.com/MU-300/Hierarchical-Projection-Unification)  
+ Dimensional reduction cascade (8D to 0D) via nested orthogonal projections ( $P_1 + P_2 = I$ ) and cyclic frame transitions ( $C_n$ ), encompassing GUT, Kaluza-Klein, holography, and singularity resolution without spacetime metrics. (CC0 1.0)*
 
 
 ### 3. Core Axiomatic Invariants Across All Layers
