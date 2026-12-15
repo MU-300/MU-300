@@ -111,6 +111,20 @@ All nine public-domain (CC0 1.0) whitepapers in this series are governed by a si
 > * **[`Hopf-Generation-from-A1-Reflection`](https://github.com/MU-300/Hopf-Generation-from-A1-Reflection)** — 最小鏡映生成元 $A_1$ と離散周期 $C_{10}$ から、正600胞体（ $2I$ ・120単元）の12本の10角形軌道（ $12 \times 10 = 120$ ）が生成され、右側セクター（ $P_2$ ・ $\{5/2\}$ ）のキラルひずみによる **位相折り畳み（丸め込み）と位相再展開（巻き戻し）** が生じる数理導出およびPython数値検証コードを公開しています。
 > * **[`Hopf-Generation-from-A1-Reflection`](https://github.com/MU-300/Hopf-Generation-from-A1-Reflection)** — Provides the algebraic derivation and numerical verification code showing how the minimal reflection generator $A_1$ and discrete period $C_{10}$ partition the 120 units ($2I$) into 12 decagonal fibers ($12 \times 10 = 120$), driving the bidirectional cycle of **Phase Folding (rolling-up)** and **Phase Unfolding (unwinding)** via chiral distortion in the right sector ($P_2$, $\{5/2\}$).
 
+---
+
+## Hierarchical Projection Unification: Dimensional Reduction Cascade (8D to 0D)
+## 階層的射影統一論：次元降下カスケード（8次元から0次元）によるメタ統一
+
+**[English]** Rather than building bottom-up unified theories on continuous manifolds with background metrics ( $g_{\mu\nu}$ ) and ad-hoc compactification, this framework establishes a top-down nested orthogonal projection filtration ( $P_1^{(8)} \supset P_1^{(4)} \supset P_1^{(3)} \supset P_1^{(2)} \supset P_1^{(0)} = 0$ ) coupled with cyclic frame transitions ( $C_n$ ). Across every tier, the single Projection Transition Operator $\mathcal M_n^{(k)} = P_1^{(k)} U_n P_1^{(k)}$ decomposes naturally into symmetric condensation (gravity $G_{ij}^{(k)}$ ) and antisymmetric phase twist (electromagnetism $F_{ij}^{(k)}$ ) without requiring tensor redefinition or artificial $8\text{D} \to 4\text{D}$ compactification. Conventional unification models (GUT, Kaluza-Klein, holography, and quantum gravity) emerge as partial cross-sections of this cascade, while spacetime singularities are resolved smoothly via discrete algebraic apoptosis ( $P_1 \to 0 \implies \mathcal M_n \to 0$ ).
+
+**[日本語]** 背景計量（ $g_{\mu\nu}$ ）や人為的なコンパクト化を伴う連続多様体上でボトムアップ型の統一理論を組み立てるのではなく、本体系は基本フレームレート $C_n$ と結合した入れ子状の直交射影フィルトレーション（ $P_1^{(8)} \supset P_1^{(4)} \supset P_1^{(3)} \supset P_1^{(2)} \supset P_1^{(0)} = 0$ ）をトップダウンに確立する。すべての階層において、単一の射影遷移演算子 $\mathcal M_n^{(k)} = P_1^{(k)} U_n P_1^{(k)}$ が対称凝縮（重力 $G_{ij}^{(k)}$ ）と反対称位相ねじれ（電磁気 $F_{ij}^{(k)}$ ）へと自然にデカルト分解されるため、階層ごとのテンソル再定義や人為的な $8\text{D} \to 4\text{D}$ コンパクト化は一切不要である。従来の各種統一論（GUT、カルツァ＝クライン理論、ホログラフィック原理、量子重力理論）はこのカスケードの部分断面に相当し、時空特異点の問題は離散代数的アポトーシス（ $P_1 \to 0 \implies \mathcal M_n \to 0$ ）によって滑らかに解消される。
+
+* **Reference Repository / 参照リポジトリ:**  
+  [`MU-300/Hierarchical-Projection-Unification`](https://github.com/MU-300/Hierarchical-Projection-Unification)  
+  *Dimensional reduction cascade (8D to 0D) via nested orthogonal projections ( $P_1 + P_2 = I$ ) and cyclic frame transitions ( $C_n$ ), encompassing GUT, Kaluza-Klein, holography, and singularity resolution without spacetime metrics. (CC0 1.0)*
+
+
 ### 3. Core Axiomatic Invariants Across All Layers
 ### 全階層を貫く3つの公理的不変量
 
