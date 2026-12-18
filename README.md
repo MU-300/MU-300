@@ -177,3 +177,8 @@ All repositories below operate under**Principal Ideal Cosmology** —eliminating
 
 ### License / ライセンス
 All repositories and interactive models are dedicated to the public domain under**CC0 1.0 Universal (CC0 1.0) Public Domain Dedication**.
+
+---
+
+**Keywords / Topics:**  
+Bohr-Einstein debate, quaternions, octonions, Coxeter groups, Hopf fibration, principal ideal cosmology, discrete algebraic physics
