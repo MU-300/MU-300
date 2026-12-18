@@ -189,10 +189,10 @@ Dimensional equations such as $E = mc^2 = h\nu$ are conversion rules linking uni
 * **Equivalence ($E = mc^2 = h\nu$)** $\leftrightarrow$ Both phase-locked inertia and cyclic frame progression are dual manifestations of the same algebraic projection cost under $P_1 + P_2 = 1$ ($P_1 P_2 = 0$).
 
 **JA:**  
-$E = mc^2 = h\nu$ のような次元付きの関係式は、単位系（$\text{kg}$、$\text{J}$、$\text{Hz}$）を経験的定数（$c$、$h$）で結びつける換算規則であるため、計量を排した本体系の**スコープ外**とします。ただし、それが示唆する構造的な等価性そのものは、無次元の代数的表現へと直接翻訳されます。
-* **質量（$m$）** $\leftrightarrow$ 離散周期（フレームレート）$C_n$ のもとで $P_1$ 射影上に安定化された単項イデアルの位相ロック拘束・残差
-* **振動数（$\nu$）** $\leftrightarrow$ 連続時間あたりの回数ではなく、$C_n$ における離散的な回転フレームの歩進ペース
-* **等価性（$E = mc^2 = h\nu$）** $\leftrightarrow$ 位相ロックされた状態（質量）も、フレームを回す回転の歩進（振動数）も、いずれも直交射影 $P_1 + P_2 = 1$（$P_1 P_2 = 0$）に伴う同一の代数的コストの表れであるという同値関係
+$E = mc^2 = h\nu$ のような次元付きの関係式は、単位系（ $\text{kg}$、 $\text{J}$ 、 $\text{Hz}$ ）を経験的定数（ $c$ 、 $h$ ）で結びつける換算規則であるため、計量を排した本体系の **スコープ外** とします。ただし、それが示唆する構造的な等価性そのものは、無次元の代数的表現へと直接翻訳されます。
+* **質量（ $m$ ）**  $\leftrightarrow$  離散周期（フレームレート） $C_n$ のもとで $P_1$ 射影上に安定化された単項イデアルの位相ロック拘束・残差
+* **振動数（ $\nu$ ）** $\leftrightarrow$ 連続時間あたりの回数ではなく、 $C_n$  における離散的な回転フレームの歩進ペース
+* **等価性（ $E = mc^2 = h\nu$ ）** $\leftrightarrow$ 位相ロックされた状態（質量）も、フレームを回す回転の歩進（振動数）も、いずれも直交射影 $P_1 + P_2 = 1$（ $P_1 P_2 = 0$ ）に伴う同一の代数的コストの表れであるという同値関係
 
 ---
 
