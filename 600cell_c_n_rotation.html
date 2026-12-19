@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>600-Cell (H₄) Cₙ Rotation Visualizer | MU-300</title>
+  <style>
+    /* ==========================================
+       Zero-Dependency Styling (MU-300 Aesthetic)
+       ========================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #02050c;
+      color: #e2e8f0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      overflow: hidden;
+      width: 100vw;
+      height: 100vh;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      cursor: grab;
+      touch-action: none;
+    }
+
+    canvas:active {
+      cursor: grabbing;
+    }
+
+    /* Glassmorphism Panel */
+    .glass {
+      background: rgba(5, 11, 24, 0.72);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.65);
+    }
+
+    /* Top-left Title Badge */
+    .title-badge {
+      position: fixed;
+      top: 16px;
+      left: 16px;
+      z-index: 10;
+      padding: 10px 16px;
+      border-radius: 12px;
+      pointer-events: none;
+    }
+
+    .title-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dot-gold-title {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #fcd34d;
+      box-shadow: 0 0 8px #fcd34d;
+      flex-shrink: 0;
+    }
+
+    .title-badge h1 {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: #e0f2fe;
+    }
+
+    .title-badge .subtitle {
+      font-size: 11px;
+      color: rgba(125, 211, 252, 0.8);
+      margin-top: 2px;
+    }
+
+    .status-readout {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      color: #fde68a;
+      margin-top: 5px;
+    }
+
+    /* Panel Toggle Button */
+    .toggle-btn {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 20;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 500;
+      color: #bae6fd;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+    }
+
+    .toggle-btn:hover {
+      color: #ffffff;
+      border-color: rgba(56, 189, 248, 0.55);
+    }
+
+    .toggle-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* Top-right Control Panel */
+    .control-panel {
+      position: fixed;
+      top: 58px;
+      right: 16px;
+      z-index: 15;
+      width: 288px;
+      max-width: calc(100vw - 32px);
+      max-height: calc(100vh - 80px);
+      overflow-y: auto;
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .control-panel.hidden {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-8px) scale(0.98);
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 6px;
+    }
+
+    .btn {
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 8px 10px;
+      cursor: pointer;
+      border: 1px solid rgba(100, 116, 139, 0.45);
+      background: rgba(30, 41, 59, 0.72);
+      color: #e2e8f0;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn:hover {
+      background: rgba(51, 65, 85, 0.85);
+      border-color: rgba(148, 163, 184, 0.7);
+    }
+
+    .btn:active {
+      transform: scale(0.96);
+    }
+
+    .btn-primary {
+      flex: 1;
+      background: rgba(14, 165, 233, 0.22);
+      border-color: rgba(56, 189, 248, 0.45);
+      color: #e0f2fe;
+    }
+
+    .btn-primary:hover {
+      background: rgba(14, 165, 233, 0.35);
+      border-color: rgba(56, 189, 248, 0.75);
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: rgba(186, 230, 253, 0.85);
+      font-weight: 500;
+    }
+
+    .mono-val {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      color: #fcd34d;
+    }
+
+    select {
+      width: 100%;
+      background: rgba(15, 23, 42, 0.88);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 12px;
+      color: #e0f2fe;
+      outline: none;
+      cursor: pointer;
+    }
+
+    select:focus {
+      border-color: #38bdf8;
+    }
+
+    /* Segmented Toggle */
+    .segmented {
+      display: flex;
+      background: rgba(15, 23, 42, 0.88);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      border-radius: 8px;
+      padding: 2px;
+    }
+
+    .seg-btn {
+      flex: 1;
+      border: none;
+      background: transparent;
+      color: #94a3b8;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 6px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .seg-btn.active {
+      background: rgba(14, 165, 233, 0.32);
+      color: #e0f2fe;
+    }
+
+    /* Sliders */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.22);
+      outline: none;
+      cursor: pointer;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #38bdf8;
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.85);
+      transition: transform 0.15s ease;
+    }
+
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.18);
+    }
+
+    input[type="range"]::-moz-range-thumb {
+      width: 14px;
+      height: 14px;
+      border: none;
+      border-radius: 50%;
+      background: #38bdf8;
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.85);
+    }
+
+    /* Preset Buttons */
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .preset-btn {
+      flex: 1;
+      min-width: 36px;
+      padding: 4px 6px;
+      font-size: 11px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      border-radius: 6px;
+      border: 1px solid rgba(71, 85, 105, 0.6);
+      background: rgba(15, 23, 42, 0.78);
+      color: #bae6fd;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .preset-btn:hover {
+      border-color: #38bdf8;
+      color: #ffffff;
+    }
+
+    .preset-btn.active {
+      background: rgba(14, 165, 233, 0.34);
+      border-color: #38bdf8;
+      color: #ffffff;
+    }
+
+    /* Checkboxes */
+    .divider {
+      border-top: 1px solid rgba(56, 189, 248, 0.16);
+      padding-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .check-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      color: #cbd5e1;
+      cursor: pointer;
+      gap: 8px;
+    }
+
+    .check-row input {
+      width: 14px;
+      height: 14px;
+      cursor: pointer;
+      accent-color: #fbbf24;
+    }
+
+    .check-row input.cyan-accent {
+      accent-color: #38bdf8;
+    }
+
+    /* Bottom-left Legend */
+    .legend {
+      position: fixed;
+      bottom: 16px;
+      left: 16px;
+      z-index: 10;
+      padding: 10px 14px;
+      border-radius: 12px;
+      pointer-events: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      max-width: calc(100vw - 32px);
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      color: #cbd5e1;
+    }
+
+    .swatch-edge {
+      width: 14px;
+      height: 2px;
+      background: #38bdf8;
+      box-shadow: 0 0 6px #38bdf8;
+      border-radius: 2px;
+    }
+
+    .swatch-gold {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #fcd34d;
+      box-shadow: 0 0 8px #fbbf24;
+      margin: 0 2.5px;
+    }
+
+    .swatch-cyan {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #7dd3fc;
+      box-shadow: 0 0 6px #38bdf8;
+      margin: 0 3.5px;
+    }
+
+    .legend-hint {
+      font-size: 10px;
+      color: rgba(148, 163, 184, 0.9);
+      border-top: 1px solid rgba(56, 189, 248, 0.14);
+      padding-top: 5px;
+      margin-top: 2px;
+    }
+
+    .attribution {
+      font-size: 10px;
+      color: rgba(148, 163, 184, 0.65);
+      letter-spacing: 0.02em;
+    }
+
+    @media (max-width: 640px) {
+      .legend {
+        bottom: 10px;
+        left: 10px;
+        padding: 8px 10px;
+      }
+      .title-badge {
+        top: 10px;
+        left: 10px;
+        padding: 8px 12px;
+      }
+      .toggle-btn {
+        top: 10px;
+        right: 10px;
+      }
+      .control-panel {
+        top: 50px;
+        right: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Main HiDPI Canvas -->
+  <canvas id="scene"></canvas>
+
+  <!-- Top-left Title Badge -->
+  <div class="title-badge glass">
+    <div class="title-row">
+      <span class="dot-gold-title"></span>
+      <h1>600-Cell (H<sub>4</sub>) C<sub>n</sub> Rotation Visualizer</h1>
+    </div>
+    <p class="subtitle">120 Vertices: 24 Hurwitz + 96 Icosians</p>
+    <div id="statusReadout" class="status-readout">Step 0 / 12 | θ = 0.0°</div>
+  </div>
+
+  <!-- Toggle Panel Button -->
+  <button id="togglePanelBtn" class="toggle-btn glass" aria-expanded="true">Controls</button>
+
+  <!-- Top-right Control Panel -->
+  <aside id="controlPanel" class="control-panel glass">
+    <!-- Playback Controls -->
+    <div class="btn-row">
+      <button id="playPauseBtn" class="btn btn-primary">Pause</button>
+      <button id="stepBtn" class="btn" title="Advance by one discrete step">Step +1</button>
+      <button id="resetBtn" class="btn" title="Reset angle, camera, and zoom">Reset View</button>
+    </div>
+
+    <!-- Rotation Mode -->
+    <div class="field">
+      <label for="rotModeSelect" class="field-header"><span>Rotation Mode</span></label>
+      <select id="rotModeSelect">
+        <option value="double4d">4D Double Rotation</option>
+        <option value="leftIso">Left Isoclinic: q(t)·x</option>
+        <option value="rightIso">Right Isoclinic: x·q(t)</option>
+        <option value="y3d">3D Y-Axis</option>
+      </select>
+    </div>
+
+    <!-- Playback Mode -->
+    <div class="field">
+      <span class="field-header"><span>Playback Mode</span></span>
+      <div class="segmented">
+        <button id="modeDiscrete" class="seg-btn active">Discrete C<sub>n</sub> Step</button>
+        <button id="modeSmooth" class="seg-btn">Continuous</button>
+      </div>
+    </div>
+
+    <!-- Cyclic Order n -->
+    <div class="field">
+      <div class="field-header">
+        <span>Cyclic Order (n)</span>
+        <span id="nValueLabel" class="mono-val">n = 12 (Δθ = 30.0°)</span>
+      </div>
+      <input id="nSlider" type="range" min="3" max="60" value="12" />
+      <div class="presets">
+        <button class="preset-btn" data-n="5">5</button>
+        <button class="preset-btn" data-n="10">10</button>
+        <button class="preset-btn active" data-n="12">12</button>
+        <button class="preset-btn" data-n="24">24</button>
+        <button class="preset-btn" data-n="30">30</button>
+        <button class="preset-btn" data-n="60">60</button>
+      </div>
+    </div>
+
+    <!-- Step Rate (FPS) -->
+    <div class="field">
+      <div class="field-header">
+        <span>Step Rate (FPS / Speed)</span>
+        <span id="fpsLabel" class="mono-val">4 FPS</span>
+      </div>
+      <input id="fpsSlider" type="range" min="1" max="30" value="4" />
+    </div>
+
+    <!-- Display Options -->
+    <div class="divider">
+      <label class="check-row">
+        <span>Highlight 24 Hurwitz Units (24-Cell)</span>
+        <input id="highlightHurwitz" type="checkbox" checked />
+      </label>
+      <label class="check-row">
+        <span>Circular Mask (MU-300 Icon Style)</span>
+        <input id="circleMaskToggle" type="checkbox" checked class="cyan-accent" />
+      </label>
+    </div>
+  </aside>
+
+  <!-- Bottom-left Legend -->
+  <div class="legend glass">
+    <div class="legend-item">
+      <span class="swatch-edge"></span>
+      <span>720 H<sub>4</sub> Edges (length 1/φ)</span>
+    </div>
+    <div class="legend-item">
+      <span class="swatch-gold"></span>
+      <span>24 Hurwitz Units (24-Cell / 2T)</span>
+    </div>
+    <div class="legend-item">
+      <span class="swatch-cyan"></span>
+      <span>96 Golden-Ratio Icosian Units</span>
+    </div>
+    <div class="legend-hint">Drag to rotate view • Scroll to zoom</div>
+    <div class="attribution">CC0 1.0 Public Domain | MU-300</div>
+  </div>
+
+  <script>
+    (function () {
+      const canvas = document.getElementById('scene');
+      const ctx = canvas.getContext('2d');
+
+      // Golden ratio φ and its reciprocal 1/φ
+      const PHI = (1 + Math.sqrt(5)) / 2;
+      const INV_PHI = 1 / PHI;
+
+      // Application state
+      const state = {
+        n: 12,
+        stepIndex: 0,
+        smoothAngle: 0,
+        isDiscrete: true,
+        isPlaying: true,
+        fps: 4,
+        rotMode: 'double4d', // 'double4d' | 'leftIso' | 'rightIso' | 'y3d'
+        highlightHurwitz: true,
+        circleMask: true,
+        // Interactive 3D camera & zoom
+        viewYaw: 0.28,
+        viewPitch: 0.22,
+        zoom: 1.0,
+        isDragging: false,
+        lastX: 0,
+        lastY: 0,
+        lastStepTime: 0,
+        lastFrameTime: 0
+      };
+
+      // ==========================================
+      // 1. Construct the Unit 4D 600-Cell (H4)
+      //    120 Vertices & 720 Edges
+      // ==========================================
+      function build600Cell() {
+        const vertices = [];
+        const seen = new Set();
+
+        function addVertex(x, y, z, w, isHurwitz) {
+          const key = `${Math.round(x * 1e4)},${Math.round(y * 1e4)},${Math.round(z * 1e4)},${Math.round(w * 1e4)}`;
+          if (!seen.has(key)) {
+            seen.add(key);
+            const norm = Math.hypot(x, y, z, w);
+            vertices.push({
+              x: x / norm,
+              y: y / norm,
+              z: z / norm,
+              w: w / norm,
+              isHurwitz
+            });
+          }
+        }
+
+        // (A) 8 permutations of (±1, 0, 0, 0) -> Hurwitz units (24-cell subset)
+        for (let i = 0; i < 4; i++) {
+          for (const s of [-1, 1]) {
+            const v = [0, 0, 0, 0];
+            v[i] = s;
+            addVertex(v[0], v[1], v[2], v[3], true);
+          }
+        }
+
+        // (B) 16 combinations of (±1/2, ±1/2, ±1/2, ±1/2) -> Hurwitz units (24-cell subset)
+        for (const s0 of [-0.5, 0.5]) {
+          for (const s1 of [-0.5, 0.5]) {
+            for (const s2 of [-0.5, 0.5]) {
+              for (const s3 of [-0.5, 0.5]) {
+                addVertex(s0, s1, s2, s3, true);
+              }
+            }
+          }
+        }
+
+        // (C) 96 Golden-ratio Icosian vertices: even permutations of (±φ/2, ±1/2, ±1/(2φ), 0)
+        const evenPerms = [
+          [0, 1, 2, 3], [0, 2, 3, 1], [0, 3, 1, 2],
+          [1, 0, 3, 2], [1, 2, 0, 3], [1, 3, 2, 0],
+          [2, 0, 1, 3], [2, 1, 3, 0], [2, 3, 0, 1],
+          [3, 0, 2, 1], [3, 1, 0, 2], [3, 2, 1, 0]
+        ];
+        const baseVals = [PHI / 2, 0.5, INV_PHI / 2, 0];
+
+        for (const p of evenPerms) {
+          for (const s0 of [-1, 1]) {
+            for (const s1 of [-1, 1]) {
+              for (const s2 of [-1, 1]) {
+                const raw = [baseVals[0] * s0, baseVals[1] * s1, baseVals[2] * s2, 0];
+                addVertex(raw[p[0]], raw[p[1]], raw[p[2]], raw[p[3]], false);
+              }
+            }
+          }
+        }
+
+        // 720 Edges: connect vertex pairs at distance 1/φ (inner product ≈ φ/2)
+        const edges = [];
+        const targetDistSq = INV_PHI * INV_PHI;
+        const eps = 1e-4;
+
+        for (let i = 0; i < vertices.length; i++) {
+          const a = vertices[i];
+          for (let j = i + 1; j < vertices.length; j++) {
+            const b = vertices[j];
+            const dx = a.x - b.x;
+            const dy = a.y - b.y;
+            const dz = a.z - b.z;
+            const dw = a.w - b.w;
+            if (Math.abs(dx * dx + dy * dy + dz * dz + dw * dw - targetDistSq) < eps) {
+              edges.push([i, j]);
+            }
+          }
+        }
+
+        return { vertices, edges };
+      }
+
+      const polytope = build600Cell();
+
+      // ==========================================
+      // 2. Quaternion & 4D Rotation Math
+      // ==========================================
+      function quatMul(a, b) {
+        return {
+          w: a.w * b.w - a.x * b.x - a.y * b.y - a.z * b.z,
+          x: a.w * b.x + a.x * b.w + a.y * b.z - a.z * b.y,
+          y: a.w * b.y - a.x * b.z + a.y * b.w + a.z * b.x,
+          z: a.w * b.z + a.x * b.y - a.y * b.x + a.z * b.w
+        };
+      }
+
+      function transformVertex(v, theta) {
+        let { x, y, z, w } = v;
+        const c = Math.cos(theta);
+        const s = Math.sin(theta);
+
+        if (state.rotMode === 'double4d') {
+          // 4D double rotation in XW and YZ planes
+          const x1 = x * c - w * s;
+          const w1 = x * s + w * c;
+          const y1 = y * c - z * s;
+          const z1 = y * s + z * c;
+          x = x1; y = y1; z = z1; w = w1;
+        } else if (state.rotMode === 'leftIso') {
+          // Left isoclinic action: q(t) * x
+          const invSqrt3 = 1 / Math.sqrt(3);
+          const half = theta * 0.5;
+          const q = {
+            w: Math.cos(half),
+            x: Math.sin(half) * invSqrt3,
+            y: Math.sin(half) * invSqrt3,
+            z: Math.sin(half) * invSqrt3
+          };
+          const res = quatMul(q, { x, y, z, w });
+          x = res.x; y = res.y; z = res.z; w = res.w;
+        } else if (state.rotMode === 'rightIso') {
+          // Right isoclinic action: x * q(t)
+          const invSqrt3 = 1 / Math.sqrt(3);
+          const half = theta * 0.5;
+          const q = {
+            w: Math.cos(half),
+            x: Math.sin(half) * invSqrt3,
+            y: Math.sin(half) * invSqrt3,
+            z: Math.sin(half) * invSqrt3
+          };
+          const res = quatMul({ x, y, z, w }, q);
+          x = res.x; y = res.y; z = res.z; w = res.w;
+        } else if (state.rotMode === 'y3d') {
+          // Pure 3D Y-axis rotation
+          const x1 = x * c - z * s;
+          const z1 = x * s + z * c;
+          x = x1; z = z1;
+        }
+
+        // Interactive 3D camera orientation (Yaw / Pitch)
+        const cy = Math.cos(state.viewYaw);
+        const sy = Math.sin(state.viewYaw);
+        const cp = Math.cos(state.viewPitch);
+        const sp = Math.sin(state.viewPitch);
+
+        const vx = x * cy - z * sy;
+        const vz1 = x * sy + z * cy;
+        const vy = y * cp - vz1 * sp;
+        const vz = y * sp + vz1 * cp;
+
+        return { x: vx, y: vy, z: vz, w, isHurwitz: v.isHurwitz };
+      }
+
+      // 4D -> 3D -> 2D perspective projection
+      function project(v4, radius) {
+        const wDist = 2.65;
+        const s4 = wDist / (wDist - v4.w);
+        const x3 = v4.x * s4;
+        const y3 = v4.y * s4;
+        const z3 = v4.z * s4;
+
+        const zDist = 4.2;
+        const s3 = zDist / (zDist - z3);
+
+        return {
+          sx: x3 * s3 * radius * 0.78 * state.zoom,
+          sy: -y3 * s3 * radius * 0.78 * state.zoom,
+          depth: z3 + v4.w * 0.65,
+          isHurwitz: v4.isHurwitz
+        };
+      }
+
+      // ==========================================
+      // 3. HiDPI Resize & Render Loop
+      // ==========================================
+      let width = 0, height = 0, dpr = 1;
+
+      function resize() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      window.addEventListener('resize', resize);
+      resize();
+
+      function updateStatusUI(theta) {
+        const readout = document.getElementById('statusReadout');
+        const deg = (((theta * 180) / Math.PI) % 360 + 360) % 360;
+        if (state.isDiscrete) {
+          readout.textContent = `Step ${state.stepIndex} / ${state.n} | θ = ${deg.toFixed(1)}°`;
+        } else {
+          readout.textContent = `Continuous | θ = ${deg.toFixed(1)}°`;
+        }
+      }
+
+      function render(now) {
+        if (!state.lastFrameTime) state.lastFrameTime = now;
+        const dt = (now - state.lastFrameTime) / 1000;
+        state.lastFrameTime = now;
+
+        // Advance rotation angle
+        if (state.isPlaying) {
+          if (state.isDiscrete) {
+            const intervalMs = 1000 / state.fps;
+            if (now - state.lastStepTime >= intervalMs) {
+              state.stepIndex = (state.stepIndex + 1) % state.n;
+              state.lastStepTime = now;
+            }
+          } else {
+            state.smoothAngle += dt * (state.fps * 0.14);
+          }
+        }
+
+        const theta = state.isDiscrete
+          ? (state.stepIndex * 2 * Math.PI) / state.n
+          : state.smoothAngle;
+
+        updateStatusUI(theta);
+
+        // Clear background
+        ctx.fillStyle = '#02050c';
+        ctx.fillRect(0, 0, width, height);
+
+        const cx = width / 2;
+        const cy = height / 2;
+        const baseRadius = Math.min(width, height) * (state.circleMask ? 0.42 : 0.46);
+
+        ctx.save();
+        ctx.translate(cx, cy);
+
+        if (state.circleMask) {
+          ctx.save();
+          ctx.beginPath();
+          ctx.arc(0, 0, baseRadius * 1.05, 0, Math.PI * 2);
+          const bgGrad = ctx.createRadialGradient(0, 0, baseRadius * 0.05, 0, 0, baseRadius * 1.05);
+          bgGrad.addColorStop(0, '#091834');
+          bgGrad.addColorStop(0.55, '#040b1b');
+          bgGrad.addColorStop(1, '#010308');
+          ctx.fillStyle = bgGrad;
+          ctx.fill();
+
+          ctx.lineWidth = 1.2;
+          ctx.strokeStyle = 'rgba(56, 189, 248, 0.24)';
+          ctx.stroke();
+          ctx.clip();
+        } else {
+          const bgGrad = ctx.createRadialGradient(0, 0, baseRadius * 0.05, 0, 0, baseRadius * 1.5);
+          bgGrad.addColorStop(0, '#07152e');
+          bgGrad.addColorStop(0.6, '#030815');
+          bgGrad.addColorStop(1, '#02050c');
+          ctx.fillStyle = bgGrad;
+          ctx.fillRect(-cx, -cy, width, height);
+        }
+
+        // Transform & project all 120 vertices
+        const projected = polytope.vertices.map(v => project(transformVertex(v, theta), baseRadius));
+
+        // Depth-sort and draw 720 edges
+        const edgeList = polytope.edges.map(([i, j]) => {
+          const a = projected[i];
+          const b = projected[j];
+          return { a, b, depth: (a.depth + b.depth) * 0.5 };
+        });
+        edgeList.sort((e1, e2) => e1.depth - e2.depth);
+
+        ctx.lineCap = 'round';
+        for (let k = 0; k < edgeList.length; k++) {
+          const { a, b, depth } = edgeList[k];
+          const t = Math.max(0, Math.min(1, (depth + 1.5) / 3.0));
+          const alpha = 0.09 + t * 0.58;
+          ctx.lineWidth = 0.55 + t * 0.75;
+          ctx.strokeStyle = `rgba(56, 189, 255, ${alpha.toFixed(3)})`;
+          ctx.beginPath();
+          ctx.moveTo(a.sx, a.sy);
+          ctx.lineTo(b.sx, b.sy);
+          ctx.stroke();
+        }
+
+        // Depth-sort and draw 120 vertices
+        const vertList = projected.slice().sort((p1, p2) => p1.depth - p2.depth);
+        for (let k = 0; k < vertList.length; k++) {
+          const p = vertList[k];
+          const t = Math.max(0, Math.min(1, (p.depth + 1.5) / 3.0));
+
+          if (state.highlightHurwitz && p.isHurwitz) {
+            const r = 1.6 + t * 2.2;
+            const glow = ctx.createRadialGradient(p.sx, p.sy, 0, p.sx, p.sy, r * 2.8);
+            glow.addColorStop(0, `rgba(255, 224, 102, ${0.7 + t * 0.3})`);
+            glow.addColorStop(0.4, `rgba(251, 191, 36, ${0.35 + t * 0.3})`);
+            glow.addColorStop(1, 'rgba(251, 191, 36, 0)');
+            ctx.fillStyle = glow;
+            ctx.beginPath();
+            ctx.arc(p.sx, p.sy, r * 2.8, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.fillStyle = `rgba(255, 240, 170, ${0.78 + t * 0.22})`;
+            ctx.beginPath();
+            ctx.arc(p.sx, p.sy, r * 0.85, 0, Math.PI * 2);
+            ctx.fill();
+          } else {
+            const r = 1.0 + t * 1.4;
+            ctx.fillStyle = state.highlightHurwitz
+              ? `rgba(125, 211, 252, ${0.25 + t * 0.65})`
+              : `rgba(253, 224, 71, ${0.35 + t * 0.55})`;
+            ctx.beginPath();
+            ctx.arc(p.sx, p.sy, r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+
+        if (state.circleMask) ctx.restore();
+        ctx.restore();
+
+        requestAnimationFrame(render);
+      }
+
+      // ==========================================
+      // 4. UI & Pointer/Wheel Event Wiring
+      // ==========================================
+      const togglePanelBtn = document.getElementById('togglePanelBtn');
+      const controlPanel = document.getElementById('controlPanel');
+      const playPauseBtn = document.getElementById('playPauseBtn');
+      const stepBtn = document.getElementById('stepBtn');
+      const resetBtn = document.getElementById('resetBtn');
+      const rotModeSelect = document.getElementById('rotModeSelect');
+      const modeDiscreteBtn = document.getElementById('modeDiscrete');
+      const modeSmoothBtn = document.getElementById('modeSmooth');
+      const nSlider = document.getElementById('nSlider');
+      const nValueLabel = document.getElementById('nValueLabel');
+      const fpsSlider = document.getElementById('fpsSlider');
+      const fpsLabel = document.getElementById('fpsLabel');
+      const highlightHurwitz = document.getElementById('highlightHurwitz');
+      const circleMaskToggle = document.getElementById('circleMaskToggle');
+      const presetBtns = document.querySelectorAll('.preset-btn');
+
+      togglePanelBtn.addEventListener('click', () => {
+        const isHidden = controlPanel.classList.toggle('hidden');
+        togglePanelBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+
+      playPauseBtn.addEventListener('click', () => {
+        state.isPlaying = !state.isPlaying;
+        playPauseBtn.textContent = state.isPlaying ? 'Pause' : 'Play';
+      });
+
+      stepBtn.addEventListener('click', () => {
+        state.isPlaying = false;
+        playPauseBtn.textContent = 'Play';
+        if (state.isDiscrete) {
+          state.stepIndex = (state.stepIndex + 1) % state.n;
+        } else {
+          state.smoothAngle += (2 * Math.PI) / state.n;
+        }
+      });
+
+      resetBtn.addEventListener('click', () => {
+        state.stepIndex = 0;
+        state.smoothAngle = 0;
+        state.viewYaw = 0.28;
+        state.viewPitch = 0.22;
+        state.zoom = 1.0;
+      });
+
+      rotModeSelect.addEventListener('change', (e) => {
+        state.rotMode = e.target.value;
+      });
+
+      function setDiscreteMode(isDiscrete) {
+        state.isDiscrete = isDiscrete;
+        modeDiscreteBtn.classList.toggle('active', isDiscrete);
+        modeSmoothBtn.classList.toggle('active', !isDiscrete);
+      }
+      modeDiscreteBtn.addEventListener('click', () => setDiscreteMode(true));
+      modeSmoothBtn.addEventListener('click', () => setDiscreteMode(false));
+
+      function updateN(val) {
+        state.n = Math.max(3, Math.min(60, parseInt(val, 10) || 12));
+        state.stepIndex = state.stepIndex % state.n;
+        nSlider.value = state.n;
+        const deltaDeg = (360 / state.n).toFixed(1);
+        nValueLabel.textContent = `n = ${state.n} (Δθ = ${deltaDeg}°)`;
+        presetBtns.forEach(btn => {
+          btn.classList.toggle('active', parseInt(btn.dataset.n, 10) === state.n);
+        });
+      }
+      nSlider.addEventListener('input', (e) => updateN(e.target.value));
+      presetBtns.forEach(btn => {
+        btn.addEventListener('click', () => updateN(btn.dataset.n));
+      });
+
+      fpsSlider.addEventListener('input', (e) => {
+        state.fps = parseInt(e.target.value, 10);
+        fpsLabel.textContent = `${state.fps} FPS`;
+      });
+
+      highlightHurwitz.addEventListener('change', (e) => {
+        state.highlightHurwitz = e.target.checked;
+      });
+
+      circleMaskToggle.addEventListener('change', (e) => {
+        state.circleMask = e.target.checked;
+      });
+
+      // Drag to rotate 3D view
+      function startDrag(x, y) {
+        state.isDragging = true;
+        state.lastX = x;
+        state.lastY = y;
+      }
+      function moveDrag(x, y) {
+        if (!state.isDragging) return;
+        const dx = x - state.lastX;
+        const dy = y - state.lastY;
+        state.lastX = x;
+        state.lastY = y;
+        state.viewYaw += dx * 0.008;
+        state.viewPitch = Math.max(-Math.PI / 2, Math.min(Math.PI / 2, state.viewPitch + dy * 0.008));
+      }
+      function endDrag() {
+        state.isDragging = false;
+      }
+
+      canvas.addEventListener('mousedown', (e) => startDrag(e.clientX, e.clientY));
+      window.addEventListener('mousemove', (e) => moveDrag(e.clientX, e.clientY));
+      window.addEventListener('mouseup', endDrag);
+
+      canvas.addEventListener('touchstart', (e) => {
+        if (e.touches.length === 1) startDrag(e.touches[0].clientX, e.touches[0].clientY);
+      }, { passive: true });
+      canvas.addEventListener('touchmove', (e) => {
+        if (e.touches.length === 1) moveDrag(e.touches[0].clientX, e.touches[0].clientY);
+      }, { passive: true });
+      canvas.addEventListener('touchend', endDrag);
+
+      // Scroll wheel zoom
+      canvas.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        const factor = e.deltaY < 0 ? 1.08 : 0.925;
+        state.zoom = Math.max(0.45, Math.min(2.6, state.zoom * factor));
+      }, { passive: false });
+
+      window.addEventListener('load', () => {
+        requestAnimationFrame(render);
+      });
+    })();
+  </script>
+</body>
+</html>
