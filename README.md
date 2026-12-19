@@ -13,11 +13,9 @@
 * **[日本語版を読む：『単項イデアルによる数理モデル宇宙論』](https://mu-300.github.io/Principal-Ideal-Cosmology/)**
   *（直交分解 P₁ + P₂ = 1 ・コクセター格子・ホップ束・離散周期 Cₙ による宇宙論の体系書）*
 
-### Interactive 4D Visualizer / 4次元正24胞体インタラクティブモデル
+### Interactive 4D Visualizer / 4次元正24胞体・正600胞体インタラクティブモデル
 * **[▶ Launch 24-Cell (16 + 8) 4D Interactive Visualizer](https://mu-300.github.io/MU-300/24_16_8_4d.html)**
   <br><i>(Interactive 4D projection of the 24-cell decomposing into 8 pure integer units $`Q_8`$ and 16 half-integer units, with chiral isoclinic rotation controls)</i>
-
-### Interactive 4D Visualizers / 4次元正24胞体・正600胞体インタラクティブモデル
 
 * **[► Launch 600-Cell (24 + 96) C_n Rotation Visualizer](https://mu-300.github.io/MU-300/600cell_c_n_rotation.html)**
   <br><i>(Discrete cyclic rotation  $C_n$  of the 600-cell ( $H_4$ ), showing 24 Hurwitz units and 96 golden-ratio Icosian vertices with left/right isoclinic actions)
