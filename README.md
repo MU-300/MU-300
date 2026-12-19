@@ -17,7 +17,7 @@
 * **[▶ Launch 24-Cell (16 + 8) 4D Interactive Visualizer](https://mu-300.github.io/MU-300/24_16_8_4d.html)**
   <br><i>(Interactive 4D projection of the 24-cell decomposing into 8 pure integer units $`Q_8`$ and 16 half-integer units, with chiral isoclinic rotation controls)</i>
 
-* **[► Launch 600-Cell (24 + 96) C_n Rotation Visualizer](https://mu-300.github.io/MU-300/600cell_c_n_rotation.html)**
+* **[▶ Launch 600-Cell (24 + 96) C_n Rotation Visualizer](https://mu-300.github.io/MU-300/600cell_c_n_rotation.html)**
   <br><i>(Discrete cyclic rotation  $C_n$  of the 600-cell ( $H_4$ ), showing 24 Hurwitz units and 96 golden-ratio Icosian vertices with left/right isoclinic actions)
 
 
