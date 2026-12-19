@@ -46,6 +46,32 @@ The validity of this framework is evaluated solely by its discrete algebraic con
 ***Cross-Scale Isomorphism:** Self-similar structural correspondence across distinct physical and informational hierarchies without dimensional rescaling.
   （**階層間同型性：** 次元の再スケーリングを介さない、異なる物理・情報階層間での自己相似的な構造対応）
 
+### Supplement: Why "Principal Ideal Cosmology"? — Rising of a Mapping and the $C_n$ Frame Rate
+### 補足：なぜ「単項イデアルの宇宙論」なのか — 写像の立ち上がりと $C_n$ フレームレート
+
+Conventional physical theories typically begin by presupposing continuous spacetime and external metrics (rulers and clocks). In contrast, **Principal Ideal Cosmology** starts from **principal-ideal stillness**—a state in which only a single reference generator ($1$ or $u$) stands. By taking a single generator as the point of departure, the framework avoids introducing external metrics or continuous time and connects an unbroken path: **rising of a mapping → triality → $C_n$ frame rate → pre-holographic projection**.
+
+多くの物理理論は、最初から連続的な時空や計量（定規・時計）を前提として出発します。これに対し本フレームワーク（『単項イデアルの宇宙論 / Principal Ideal Cosmology』）は、**単項イデアルの静止（基準となる1つの生成元 $1$ や $u$ だけが立っている状態）**を出発点に置きます。「単項（ただ1つの生成元・関係）」を起点とするからこそ、後付けの計量や連続時間を排除したまま、**「写像の立ち上がり → トリアリティ → $C_n$ フレームレート → ホログラフィの原型」**という1本の筋道がすべて繋がります。
+
+1. **Prior to Emergence / 立ち上がり前（単項の静止）**
+   The initial state consists solely of a single reference generator ($1$ or $u$) standing as a principal ideal. At this stage, neither change nor time exists.
+   最初の状態は、基準となる1つの元（生成元 $1$ や $u$）が単項イデアルとして静かに立っているだけの状態です。ここにはまだ「変化」も「時間」も存在しません。
+
+2. **Rising of a Mapping / 写像の立ち上がり（数学的動力の起点）**
+   Once a second element $u$ stands alongside the reference $1$ and two reflections compose, a transformation mapping intrinsically rises: $B_u(x) = uxu$ (alongside $L_u, R_u$). This constitutes a purely mathematical "origin of dynamics" without introducing external metrics, forces, or energy. Within the 8-dimensional octonionic triality symmetry, the three actions $L_u, R_u, B_u$ (corresponding to the 8-dimensional vector and two spinor representations in the language of $\mathrm{SO}_8$/$\mathrm{Spin}_8$) naturally form a closed driving structure in which they can interchange symmetrically on the same space.
+   基準の元 $1$ に対してもう1つの元 $u$ が立ち、2つの鏡映が合成される瞬間、$B_u(x) = uxu$（あるいは $L_u, R_u$）という**写像（変換操作）が立ち上がります**。これが、外部の計量やエネルギーを一切持ち込まない、純粋に数学的な「動力（変換の起点）」です。8次元（八元数 $\mathbb{O}$）特有のトリアリティ対称性のもとでは、$L_u, R_u, B_u$ の3つの作用（$\mathrm{SO}_8$／$\mathrm{Spin}_8$ の言語でいえば、8次元ベクトルと2つのスピノルに相当）が同じ器の上で対等に入れ替わる、閉じた駆動構造へと自然に接続します。
+
+3. **Emergence of the $C_n$ Frame Rate / $C_n$ フレームレートの創発**
+   Coupled with orthogonal projection ($P_1 + P_2 = 1, \; P_1 P_2 = 0$), the rising mapping sheds surplus degrees of freedom into the orthogonal complement $P_2$ and rounds into a finite cyclic structure within $P_1$. The resulting discrete iteration cycle (the cyclic group $C_n$) serves as the **$C_n$ frame rate**—replacing continuous time within this metric-free architecture.
+   立ち上がった写像は、直交射影（$P_1 + P_2 = 1, \; P_1 P_2 = 0$）と結びつきながら、余剰な自由度を $P_2$ 側へ排出し、$P_1$ 側の有限な巡回構造へと丸め込まれます。このとき、写像が反復・巡回して一巡する離散的なステップ数（巡回群 $C_n$）が、本理論における**「時間」の代替となる $C_n$ フレームレート**です。
+
+4. **Pre-Holographic Projection / ホログラフィの原型**
+   The structure in which a mapping rises from the reference pair ($1, u$), sheds surplus degrees of freedom into $P_2$ via orthogonal projection ($P_1 + P_2 = 1$), and condenses its phase trace into the finite cycle $C_n$ on $P_1$ is not optical interference or physical holography itself; rather, it acts as an **algebraic prototype (the beginning) of holography**, folding higher-dimensional relations into a metric-free phase pattern on a lower-dimensional boundary.
+   この「基準（$1$）と参照（$u$）のペアから写像が立ち上がり、直交射影 $P_1 + P_2 = 1$ を通じて $P_2$ 側の余剰自由度を排出しつつ、その位相の痕跡が $P_1$ 側の有限巡回 $C_n$ に凝縮して現れる」構造は、光学的な干渉や物理的なホログラフィ原理そのものではありませんが、**高次元の関係性を計量なしの位相パターンとして低次元の境界に畳み込む「ホログラフィの代数的な原型（始まり）」**として機能します。
+
+> **Core Note / 要約**: Starting from principal-ideal stillness, the very process in which a **mapping rises from symmetry and rounds into a finite cycle $C_n$ via orthogonal projection** is what manifests as the frame rate and the pre-holographic projection. / 単項の静止から出発し、対称性によって**写像が立ち上がり、直交射影を経て有限巡回 $C_n$ へと丸め込まれるプロセス**そのものが、本理論における時間（フレームレート）およびホログラフィの原型として観測されます。
+
+
 ## Foundational Contrast: Static $`U(1) `$ Gauge vs. Dynamic $` C_n`$ Drive
 ## 根源的対比：静的な $`U(1) `$ ゲージ対称性 vs. 動的な $` C_n`$ 駆動源
 
