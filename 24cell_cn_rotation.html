@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>24-Cell (16 + 8) C_n Rotation Visualizer | Principal Ideal Cosmology</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --panel: rgba(17, 24, 39, 0.88);
+      --border: rgba(148, 163, 184, 0.25);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --q8-color: #38bdf8;     /* 8 vertices: 16-cell / Q8 pure units */
+      --half-color: #f59e0b;   /* 16 vertices: 8-cell / half-integer Hurwitz units */
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      overflow: hidden;
+      height: 100vh;
+      width: 100vw;
+      display: flex;
+      flex-direction: column;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      cursor: grab;
+    }
+    canvas:active { cursor: grabbing; }
+
+    .header {
+      position: fixed;
+      top: 14px;
+      left: 16px;
+      z-index: 10;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      backdrop-filter: blur(8px);
+      max-width: 440px;
+      pointer-events: none;
+    }
+    .header h1 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 4px;
+    }
+    .header p {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: var(--text);
+    }
+    .legend span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .controls {
+      position: fixed;
+      bottom: 16px;
+      left: 16px;
+      right: 16px;
+      z-index: 10;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      backdrop-filter: blur(8px);
+    }
+    .group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+    }
+    .group label {
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    button, select {
+      background: #1e293b;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 0.82rem;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    button:hover, select:hover {
+      background: #334155;
+      border-color: var(--accent);
+    }
+    button.active {
+      background: #0284c7;
+      border-color: #38bdf8;
+      color: #fff;
+    }
+    input[type="range"] {
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+    .status {
+      margin-left: auto;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    @media (max-width: 720px) {
+      .header { max-width: calc(100vw - 32px); }
+      .status { margin-left: 0; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>24-Cell (16 + 8) C<sub>n</sub> Rotation Visualizer</h1>
+    <p>
+      Discrete cyclic rotation C<sub>n</sub> and continuous rotation of the 24-cell (F<sub>4</sub> / 24 Hurwitz units).<br/>
+      Drag to orbit in 3D, scroll to zoom.
+    </p>
+    <div class="legend">
+      <span><i class="dot" style="background: var(--q8-color);"></i>8 vertices (16-cell / Q<sub>8</sub>: ±1, ±i, ±j, ±k)</span>
+      <span><i class="dot" style="background: var(--half-color);"></i>16 vertices (8-cell / half-integer (±1±i±j±k)/2)</span>
+    </div>
+  </div>
+
+  <canvas id="canvas"></canvas>
+
+  <div class="controls">
+    <div class="group">
+      <button id="playBtn" class="active">⏸ Pause</button>
+      <button id="stepBtn">⏭ +1 Step</button>
+      <button id="resetBtn">↺ Reset</button>
+    </div>
+
+    <div class="group">
+      <label for="cnSelect">Cyclic Group C<sub>n</sub>:</label>
+      <select id="cnSelect">
+        <option value="4">C₄ (90°/step)</option>
+        <option value="6">C₆ (60°/step)</option>
+        <option value="8" selected>C₈ (45°/step)</option>
+        <option value="12">C₁₂ (30°/step)</option>
+        <option value="24">C₂₄ (15°/step)</option>
+        <option value="continuous">Continuous</option>
+      </select>
+    </div>
+
+    <div class="group">
+      <label for="planeSelect">4D Rotation Plane:</label>
+      <select id="planeSelect">
+        <option value="isoclinic" selected>Isoclinic (XW + YZ)</option>
+        <option value="xw">XW plane</option>
+        <option value="xy">XY plane</option>
+        <option value="zw">ZW plane</option>
+      </select>
+    </div>
+
+    <div class="group">
+      <label for="speedRange">Speed:</label>
+      <input id="speedRange" type="range" min="1" max="10" value="4" />
+    </div>
+
+    <div class="status" id="statusText">Step 0 / 8 (0.0°)</div>
+  </div>
+
+  <script>
+    const canvas = document.getElementById("canvas");
+    const ctx = canvas.getContext("2d");
+
+    const playBtn = document.getElementById("playBtn");
+    const stepBtn = document.getElementById("stepBtn");
+    const resetBtn = document.getElementById("resetBtn");
+    const cnSelect = document.getElementById("cnSelect");
+    const planeSelect = document.getElementById("planeSelect");
+    const speedRange = document.getElementById("speedRange");
+    const statusText = document.getElementById("statusText");
+
+    let width = 0, height = 0, dpr = 1;
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      width = window.innerWidth;
+      height = window.innerHeight;
+      canvas.width = Math.floor(width * dpr);
+      canvas.height = Math.floor(height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    window.addEventListener("resize", resize);
+    resize();
+
+    // --- 24-cell (Hurwitz 24 units) generation ---
+    // type 0: 8 vertices (16-cell / Q8 pure units)
+    // type 1: 16 vertices (8-cell / half-integer units)
+    const vertices = [];
+    for (let i = 0; i < 4; i++) {
+      for (const s of [-1, 1]) {
+        const v = [0, 0, 0, 0];
+        v[i] = s;
+        vertices.push({ v, type: 0 });
+      }
+    }
+    for (const s0 of [-0.5, 0.5]) {
+      for (const s1 of [-0.5, 0.5]) {
+        for (const s2 of [-0.5, 0.5]) {
+          for (const s3 of [-0.5, 0.5]) {
+            vertices.push({ v: [s0, s1, s2, s3], type: 1 });
+          }
+        }
+      }
+    }
+
+    // Edges: in the unit-norm 24-cell, adjacent vertices have distance = 1 (squared distance = 1)
+    const edges = [];
+    for (let i = 0; i < vertices.length; i++) {
+      for (let j = i + 1; j < vertices.length; j++) {
+        const a = vertices[i].v;
+        const b = vertices[j].v;
+        let d2 = 0;
+        for (let k = 0; k < 4; k++) d2 += (a[k] - b[k]) ** 2;
+        if (Math.abs(d2 - 1.0) < 1e-6) {
+          edges.push([i, j, vertices[i].type === vertices[j].type ? vertices[i].type : 2]);
+        }
+      }
+    }
+
+    // State
+    let modeCn = cnSelect.value;
+    let isContinuous = modeCn === "continuous";
+    let n = isContinuous ? 8 : parseInt(modeCn, 10);
+    let step = 0;
+    let continuousAngle = 0;
+    let isPlaying = true;
+    let lastTick = performance.now();
+    let lastFrame = performance.now();
+
+    // Camera (3D orbit)
+    let yaw = 0.55;
+    let pitch = 0.35;
+    let zoom = 1.0;
+    let dragging = false;
+    let lastX = 0, lastY = 0;
+
+    canvas.addEventListener("pointerdown", (e) => {
+      dragging = true;
+      lastX = e.clientX;
+      lastY = e.clientY;
+    });
+    window.addEventListener("pointerup", () => { dragging = false; });
+    window.addEventListener("pointermove", (e) => {
+      if (!dragging) return;
+      const dx = e.clientX - lastX;
+      const dy = e.clientY - lastY;
+      lastX = e.clientX;
+      lastY = e.clientY;
+      yaw += dx * 0.008;
+      pitch = Math.max(-1.45, Math.min(1.45, pitch + dy * 0.008));
+    });
+    canvas.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      zoom = Math.max(0.45, Math.min(2.6, zoom * (e.deltaY > 0 ? 0.92 : 1.08)));
+    }, { passive: false });
+
+    playBtn.addEventListener("click", () => {
+      isPlaying = !isPlaying;
+      playBtn.textContent = isPlaying ? "⏸ Pause" : "▶ Play";
+      playBtn.classList.toggle("active", isPlaying);
+    });
+
+    stepBtn.addEventListener("click", () => {
+      if (isContinuous) {
+        continuousAngle = (continuousAngle + Math.PI / 12) % (Math.PI * 2);
+      } else {
+        step = (step + 1) % n;
+      }
+      updateStatus();
+    });
+
+    resetBtn.addEventListener("click", () => {
+      step = 0;
+      continuousAngle = 0;
+      yaw = 0.55;
+      pitch = 0.35;
+      zoom = 1.0;
+      updateStatus();
+    });
+
+    cnSelect.addEventListener("change", () => {
+      modeCn = cnSelect.value;
+      if (modeCn === "continuous") {
+        if (!isContinuous) {
+          continuousAngle = (step * 2 * Math.PI) / n;
+        }
+        isContinuous = true;
+      } else {
+        n = parseInt(modeCn, 10);
+        if (isContinuous) {
+          step = Math.round((continuousAngle / (2 * Math.PI)) * n) % n;
+        } else {
+          step = step % n;
+        }
+        isContinuous = false;
+      }
+      updateStatus();
+    });
+
+    function updateStatus() {
+      if (isContinuous) {
+        const deg = (((continuousAngle * 180) / Math.PI) % 360 + 360) % 360;
+        statusText.textContent = `Continuous (${deg.toFixed(1)}°)`;
+      } else {
+        const deg = ((step * 360) / n).toFixed(1);
+        statusText.textContent = `Step ${step} / ${n} (${deg}°)`;
+      }
+    }
+    updateStatus();
+
+    function rotate4D(v, angle, mode) {
+      const c = Math.cos(angle);
+      const s = Math.sin(angle);
+      let [x, y, z, w] = v;
+      if (mode === "isoclinic") {
+        const nx = x * c - w * s;
+        const nw = x * s + w * c;
+        const ny = y * c - z * s;
+        const nz = y * s + z * c;
+        return [nx, ny, nz, nw];
+      } else if (mode === "xw") {
+        return [x * c - w * s, y, z, x * s + w * c];
+      } else if (mode === "xy") {
+        return [x * c - y * s, x * s + y * c, z, w];
+      } else {
+        return [x, y, z * c - w * s, z * s + w * c];
+      }
+    }
+
+    function projectTo2D(v4) {
+      // 4D -> 3D perspective projection
+      const dist4 = 2.6;
+      const wScale = dist4 / (dist4 - v4[3]);
+      const x3 = v4[0] * wScale;
+      const y3 = v4[1] * wScale;
+      const z3 = v4[2] * wScale;
+
+      // 3D camera rotation
+      const cy = Math.cos(yaw), sy = Math.sin(yaw);
+      const cp = Math.cos(pitch), sp = Math.sin(pitch);
+
+      const rx = x3 * cy - z3 * sy;
+      const rz0 = x3 * sy + z3 * cy;
+      const ry = y3 * cp - rz0 * sp;
+      const rz = y3 * sp + rz0 * cp;
+
+      const scale = Math.min(width, height) * 0.28 * zoom;
+      const dist3 = 4.2;
+      const p = dist3 / (dist3 - rz);
+      return {
+        x: width / 2 + rx * scale * p,
+        y: height / 2 - ry * scale * p,
+        z: rz,
+        w: v4[3],
+        p
+      };
+    }
+
+    function render(now) {
+      const dt = (now - lastFrame) / 1000;
+      lastFrame = now;
+      const speed = parseInt(speedRange.value, 10);
+
+      if (isPlaying) {
+        if (isContinuous) {
+          continuousAngle = (continuousAngle + dt * (0.2 + speed * 0.15)) % (Math.PI * 2);
+          updateStatus();
+        } else {
+          const interval = 1100 - speed * 95;
+          if (now - lastTick >= interval) {
+            step = (step + 1) % n;
+            lastTick = now;
+            updateStatus();
+          }
+        }
+      }
+
+      ctx.clearRect(0, 0, width, height);
+
+      const angle = isContinuous ? continuousAngle : (step * 2 * Math.PI) / n;
+      const mode = planeSelect.value;
+
+      const projected = vertices.map((item) => {
+        const r4 = rotate4D(item.v, angle, mode);
+        const pt = projectTo2D(r4);
+        return { ...pt, type: item.type };
+      });
+
+      // Draw edges
+      for (const [i, j, edgeType] of edges) {
+        const a = projected[i];
+        const b = projected[j];
+        const depthAlpha = Math.max(0.12, Math.min(0.65, 0.35 + (a.z + b.z) * 0.12));
+        ctx.beginPath();
+        ctx.moveTo(a.x, a.y);
+        ctx.lineTo(b.x, b.y);
+        if (edgeType === 0) {
+          ctx.strokeStyle = `rgba(56, 189, 248, ${depthAlpha})`;
+          ctx.lineWidth = 1.6;
+        } else if (edgeType === 1) {
+          ctx.strokeStyle = `rgba(245, 158, 11, ${depthAlpha})`;
+          ctx.lineWidth = 1.4;
+        } else {
+          ctx.strokeStyle = `rgba(148, 163, 184, ${depthAlpha * 0.7})`;
+          ctx.lineWidth = 1.0;
+        }
+        ctx.stroke();
+      }
+
+      // Draw vertices sorted back-to-front
+      const sorted = projected.slice().sort((a, b) => a.z - b.z);
+      for (const pt of sorted) {
+        const r = Math.max(3.2, 6.2 * pt.p);
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, r, 0, Math.PI * 2);
+        ctx.fillStyle = pt.type === 0 ? "#38bdf8" : "#f59e0b";
+        ctx.fill();
+        ctx.strokeStyle = "rgba(15, 23, 42, 0.9)";
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+      }
+
+      requestAnimationFrame(render);
+    }
+    requestAnimationFrame(render);
+  </script>
+</body>
+</html>
