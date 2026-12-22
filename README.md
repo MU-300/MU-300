@@ -83,7 +83,7 @@ Conventional physical theories typically begin by presupposing continuous spacet
 
 In conventional mathematics and physics, the Hopf fibration ( $`S^1 \hookrightarrow S^3 \to S^2`$) is governed by the continuous circle group $` U(1) `$ . However, modern science treats $` U(1) `$ as a**passive, static symmetry** —a redundant phase degree of freedom to be quotiented out ($` S^3 / U(1) \cong S^2 `$) or discarded upon observation—while delegating all system dynamics to continuous time derivatives ($` \partial / \partial t`$).
 
-標準的な数学や物理学では、ホップ束（ $`S^1 \hookrightarrow S^3 \to S^2 `$ ）の構造群として連続円周群 $` U(1) `$ が置かれます。しかし現代科学では、 $` U(1) `$ を**「受動的かつ静的な対称性」** ——すなわち観測時に商空間化（ $` S^3 / U(1) \cong S^2 `$ ）して潰す、あるいは切り捨てるべき冗長な位相自由度——として扱い、系の運動や変化の駆動はすべて連続時間微分（ $` \partial / \partial t`$ ）に委ねています。
+標準的な数学や物理学では、ホップ束（ $`S^1 \hookrightarrow S^3 \to S^2 `$ ）の構造群として連続円周群 $` U(1) `$ が置かれます。しかし現代科学では、 $` U(1) `$ を **「受動的かつ静的な対称性」**  ——すなわち観測時に商空間化（ $` S^3 / U(1) \cong S^2 `$ ）して潰す、あるいは切り捨てるべき冗長な位相自由度——として扱い、系の運動や変化の駆動はすべて連続時間微分（ $` \partial / \partial t`$ ）に委ねています。
 
 This series inverts that hierarchy. Rather than presupposing continuous time $`t `$ and treating $` U(1) `$ as a static background gauge, we define the**discrete cyclic frame rate** $` C_n`$ as the active**driving engine** itself.
 
