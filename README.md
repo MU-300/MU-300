@@ -31,6 +31,11 @@
 * **[▶ Explore Discrete Reflection Geometry & Quotient Space Emergence (W / W_J)](https://github.com/MU-300/Discrete-Reflection-Quotient-Space)** <i>
 <br>(Physical $B_3$ trihedral mirror verification of orthogonal projection $P_1 + P_2 = 1$, unifying local asymmetry with global symmetry and simultaneous particle–galaxy emergence from a single dimensionless reflection space / 直交射影と実物 $B_3$ 三角錐ミラーによる剰余空間 $W / W_J$ の検証。局所的非対称性と大域的対称性の反転、および単一鏡映空間からの粒子・銀河の同時創発モデル)</i>
 
+### Structural Singularity Avoidance / 構造的な特異点回避
+Rather than presenting empirical claims or ad hoc quantum corrections, this framework addresses singularity avoidance purely as **mathematical consistency**: under orthogonal projection ($P_1 + P_2 = 1$) and the discrete cyclic group $C_n$, divergences do not structurally arise. The boundary state $(P_1, P_2) = (0, 1)$ is not a terminal singularity, but a cyclic refolding point initiating the next period.
+
+本体系における特異点回避（`singularity-avoidance`）は、観測で証明された事実や後付けの量子補正としてではなく、 **「直交射影（ $P_1 + P_2 = 1$ ）と巡回群 $C_n$ のもとで発散を構造的に生じさせない、数理的な一貫性」** として位置づけられる。境界状態 $(P_1, P_2) = (0, 1)$ は終端の特異点ではなく、次の周期を立ち上げる巡回的な折り返し点である。
+
 ---
 ## Scope & Axiomatic Boundaries / 適用範囲および公理的境界
 
