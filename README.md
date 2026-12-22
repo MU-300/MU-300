@@ -229,4 +229,4 @@ $E = mc^2 = h\nu$ のような次元付きの関係式は、単位系（ $\text{
 ---
 
 **Keywords / Topics:**  
-Bohr-Einstein debates, alternative cosmology, universe perspective, quaternions, octonions, Coxeter groups, Hopf fibration, principal ideal cosmology, discrete algebraic physics
+Bohr-Einstein debates, alternative cosmology, universe perspective, quaternions, octonions, Coxeter groups, Hopf fibration, principal ideal cosmology, discrete algebraic physics, mathematical-physics, theoretical-physics
