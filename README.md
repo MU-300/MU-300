@@ -241,10 +241,6 @@ All repositories below operate under**Principal Ideal Cosmology** —eliminating
 
 ---
 
-### License / ライセンス
-All repositories and interactive models are dedicated to the public domain under**CC0 1.0 Universal (CC0 1.0) Public Domain Dedication**.
-
----
 
 ### Note on Dimensional Relations ($E = mc^2 = h\nu$) / 次元付き関係式の扱いについて
 
