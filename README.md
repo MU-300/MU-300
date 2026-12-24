@@ -82,6 +82,22 @@ Conventional physical theories typically begin by presupposing continuous spacet
 
 >  **Core Note / 要約** : Starting from principal-ideal stillness, the very process in which a **mapping rises from symmetry and rounds into a finite cycle $C_n$ via orthogonal projection** is what manifests as the frame rate and the pre-holographic projection. / 単項の静止から出発し、対称性によって **写像が立ち上がり、直交射影を経て有限巡回  $C_n$  へと丸め込まれるプロセス** そのものが、本理論における時間（フレームレート）およびホログラフィの原型として観測されます。
 
+## Related Frameworks / 関連理論との比較
+
+The table below positions **Principal Ideal Cosmology** alongside representative singularity-avoidance and emergent-spacetime approaches in the literature.  
+下表は、特異点回避および時空創発を扱う代表的な既存アプローチと、本フレームワーク（**Principal Ideal Cosmology**）の立場を比較したものです。
+
+| Feature / 特徴 | Octonion / Jordan Gravity<br>（八元数・ジョルダン代数重力） | Loop Quantum Cosmology (LQC)<br>（ループ量子宇宙論） | String Gas Cosmology (SGC)<br>（弦ガス宇宙論） | **Principal Ideal Cosmology<br>(単項イデアル宇宙論)** |
+| :--- | :--- | :--- | :--- | :--- |
+| **Mechanism for Avoidance**<br>（特異点回避の仕組み） | Algebraic phase transition into a non-associative 8D algebra ($t=0$ does not exist).<br>非結合的な8次元代数への相転移（ $t=0$  の不在）。 | Quantum bounce: discrete geometry creates a repulsive force at Planck density.<br>量子バウンス：離散幾何がプランク密度で反発力を生む。 | T-duality & Hagedorn phase: winding strings prevent contraction below string length.<br>T双対性とハゲドーン相：巻き付き弦が弦長以下の収縮を防ぐ。 | **Structural orthogonal projection:** $P_1 + P_2 = 1$ <br>($P_1 P_2 = 0$) anchored at $(P_1, P_2)=(0,1)$ avoids metric divergence without dynamical repulsion.<br> **構造的直交射影：**  $P_1+P_2=1$ <br>（ $P_1P_2=0$ ）とゼロ座 $(0,1)$ を起点とする離散構造により、物理的な反発力に頼らず発散を回避。 |
+| **Status of Spacetime**<br>（時空の位置づけ） | Emergent 4D continuum projected from an algebraic/matrix phase.<br>代数／行列相から射影される創発的4次元連続体。 | Discrete quantum geometry (spin networks / atoms of area & volume).<br>離散的量子幾何学（面積・体積の原子／スピンネットワーク）。 | Continuous background geometry probed by 1D extended strings.<br>連続的な背景幾何学（1次元の広がりを持つ弦）。 | **Metric-free discrete projection:** No continuous background metric is assumed; geometry arises via Coxeter-group reflections.<br>**非計量・離散射影：** 連続的な背景計量を一切仮定せず、コクセター群の鏡映と射影として構成。 |
+| **Primary Mathematical Tool**<br>（主な数学的道具） | Octonions ($\mathbb{O}$), exceptional Lie groups ($G_2, E_8$), Jordan algebras.<br>八元数、例外リー群（ $G_2, E_8$ ）、ジョルダン代数。 | Ashtekar variables, holonomies, spin networks, difference equations.<br>アシュテカル変数、ホロノミー、スピンネットワーク。 | Perturbative string theory, T-duality, statistical mechanics.<br>摂動弦理論、T双対性、統計力学。 | **Hurwitz units ($\mathbb{H}, \mathbb{O}$), principal ideals, Coxeter groups, Hopf fibrations, cyclic frame rate $C_n$.**<br>フルヴィッツ単元、単項イデアル、コクセター群、ホップ束、離散巡回群 $C_n$。 |
+| **Pre-Big Bang Picture**<br>（ビッグバン前の描像） | Timeless, non-geometric algebraic state.<br>時間のない非幾何学的な代数状態。 | Contracting classical universe bouncing into expansion.<br>収縮する古典宇宙から膨張枝へのバウンス。 | Quasi-static thermal Hagedorn phase.<br>準静的な熱的「ハゲドーン」相。 | **Frame rate $C_n$ rather than time:** No external continuous time or energy; cyclic stepping from $P_2=1$.<br>**時間ではなくフレームレート $C_n$：** 外部の連続時間やエネルギーを仮定せず、 $P_2=1$  からの離散サイクルとして記述。 |
+| **Current Stage**<br>（現在の段階） | Exploratory unification focus.<br>探索的（統一理論への注力）。 | Advanced (specific CMB signatures).<br>先進的（CMBでの検証予測あり）。 | Intermediate (scale-invariant perturbations).<br>中間的（スケール不変な揺らぎ）。 | **Conceptual & numerical simulation:** Python visualizations & whitepapers.<br>**概念・数値シミュレーション：** Pythonによる視覚化と白書群。 |
+
+> **Scope & License Note / 適用範囲とライセンスに関する注記：**  
+> The **CC0 1.0 Universal** license applies solely to the original content, theoretical formulation, code, and diagrams of *Principal Ideal Cosmology*. All referenced external theories, frameworks, and concepts remain the intellectual property of their respective authors and fields.  
+> **CC0 1.0 Universal** ライセンスは、本リポジトリ独自の理論構成・コード・図版（*Principal Ideal Cosmology*）にのみ適用されます。表中で言及している外部の理論・枠組み・概念の権利は、それぞれの著者および分野に帰属します。
 
 ## Foundational Contrast: Static $`U(1) `$ Gauge vs. Dynamic $` C_n`$ Drive
 ## 根源的対比：静的な $`U(1) `$ ゲージ対称性 vs. 動的な $` C_n`$ 駆動源
