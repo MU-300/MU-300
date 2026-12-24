@@ -110,7 +110,7 @@ Scope & License Note / 適用範囲とライセンスに関する注記：
 
 > **Note on Bell's Inequality / ベルの不等式について：**  
 > This framework does not assume a continuous background metric or classical local hidden variables; correlations arise from shared algebraic/cyclic structures ($P_1 + P_2 = 1$, $C_n$) prior to metric separation. A formal, quantitative derivation of the CHSH bound ($2\sqrt{2}$) within this discrete projection framework remains an open topic for future work.  
-> 本体系は連続的な背景計量や古典的な局所隠れた変数を仮定しておらず、相関は計量的分離の前の共有された代数・巡回構造（$P_1 + P_2 = 1$、$C_n$）から生じると捉えています。この離散射影の枠組みにおける CHSH 不等式の上限（$2\sqrt{2}$）の形式的な定量導出は、今後の課題としています。
+> 本体系は連続的な背景計量や古典的な局所隠れた変数を仮定しておらず、相関は計量的分離の前の共有された代数・巡回構造（ $P_1 + P_2 = 1$、 $C_n$ ）から生じると捉えています。この離散射影の枠組みにおける CHSH 不等式の上限（ $2\sqrt{2}$ ）の形式的な定量導出は、今後の課題としています。
 
 ## Foundational Contrast: Static $`U(1) `$ Gauge vs. Dynamic $` C_n`$ Drive
 ## 根源的対比：静的な $`U(1) `$ ゲージ対称性 vs. 動的な $` C_n`$ 駆動源
