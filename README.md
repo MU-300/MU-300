@@ -1,10 +1,16 @@
 # Discrete Algebraic Cosmology & Particle Architecture
 (直交射影と単項イデアル・有限コクセター群による離散数理物理アーキテクチャ)
 
+> **Reader's Note / お読みいただく方へ：**  
+> This repository presents an independent, non-peer-reviewed conceptual framework shared openly for researchers and enthusiasts. AI tools were used to assist with drafting, structuring, and documentation. Please read and evaluate all claims, derivations, and code critically and independently.  
+> 本リポジトリは、研究者・愛好家向けにオープンに公開している独立した未査読の概念的フレームワークです。文章の作成・構造化・文書化にはAIツールを活用しています。すべての主張・導出・コードについては、ご自身の目で慎重かつ批判的にご検討ください。
+
 > **研究手法と検証体制について / Note on Methodology & AI-Assisted Verification:**
-> 本理論の核心的着想・公理系・宇宙論的枠組み（単項イデアルによる直交射影  $P_1 + P_2 = 1$ 、離散周期  $C_{10}$  に基づく位相折り畳みと再展開サイクル等）はすべて著者（Moriaki Mizuno）の独創によるものです。その上で、各命題の代数的整合性の点検、Pythonによる離散座標・群論シミュレーションの実装、図式化、および日英バイリンガル文書化のプロセスにおいて、AI（Gemini）による考察サポートおよび数値検証を活用しています。
+> 本理論の核心的着想・公理系・宇宙論的枠組み（単項イデアルによる直交射影   $P_1 + P_2 = 1$  、離散周期  $C_{10}$  に基づく位相折り畳みと再展開サイクル等）はすべて著者（Moriaki Mizuno）の独創によるものです。その上で、各命題の代数的整合性の点検、Pythonによる離散座標・群論シミュレーションの実装、図式化、および日英バイリンガル文書化のプロセスにおいて、AI（Gemini）による考察サポートおよび数値検証を活用しています。
 >
 > All core theoretical concepts, axioms, and the overarching cosmological framework presented in this work—including orthogonal projection via principal ideals ($P_1 + P_2 = 1$) and the bidirectional Phase Folding/Unfolding cycle governed by discrete period $C_{10}$—are the original work of the author (Moriaki Mizuno / MU-300). Throughout the development process, AI (Gemini) was utilized as a collaborative analytical and verification assistant for checking algebraic consistency, implementing Python numerical/group-theoretic simulations, generating diagrams, and standardizing bilingual documentation.
+
+
 
 ### Digital Monograph (Jupyter Book) / デジタル書籍（単項イデアルによる数理モデル宇宙論）
 
