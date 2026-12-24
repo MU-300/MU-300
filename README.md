@@ -265,7 +265,7 @@ $E = mc^2 = h\nu$ のような次元付きの関係式は、単位系（ $\text{
 **Keywords / Topics:**  
 Cosmology, mathematical-physics, theoretical-physics, singularity-avoidance, quaternions, octonions, Coxeter groups, Hopf fibration, alternative cosmology, metric-free-holonomy universe perspective, principal ideal cosmology, discrete algebraic physics, Bohr-Einstein debates
  
-
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 > **Disclaimer / 免責事項（無保証）：**  
 > This work is provided **"AS IS"**, without warranty of any kind, express or implied, under CC0 1.0 Universal. The author assumes no liability for any damages or consequences arising from the use of this theoretical framework, documents, or simulation code.  
 > 本成果物（理論体系・文書・シミュレーションコード）は CC0 1.0 Universal に基づき **「現状有姿（AS IS）」かつ無保証** で提供されます。著者は、本内容の利用または参照によって生じたいかなる損害や結果についても一切の責任を負いません。
