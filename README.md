@@ -121,9 +121,9 @@ To clarify the positioning of this metric-free, discrete model, the table below 
 > **CC0 1.0 Universal** ライセンスは、本リポジトリ独自の理論構成・コード・図版（*Principal Ideal Cosmology*）にのみ適用されます。表中で言及している外部の理論・枠組み・概念の権利は、それぞれの著者および分野に帰属します。
 
 <br>**Note on Bell's Inequality / ベルの不等式について：**
-This framework does not assume a continuous background metric or classical local hidden variables; correlations arise from shared algebraic/cyclic structures ($P_1 + P_2 = 1$, $C_n$) prior to metric separation. A quantitative algebraic derivation of the CHSH bound ($2\sqrt{2}$), its unified origin with single-particle double-slit interference via the norm-preserving $\pm 45^\circ$ ($\frac{1}{\sqrt{2}}$) projection, and numerical verification scripts are published in the companion repository: [MU-300/Non-Metric-Bell-and-Double-Slit](https://github.com/MU-300/Non-Metric-Bell-and-Double-Slit).
+This framework does not assume a continuous background metric or classical local hidden variables; correlations arise from shared algebraic/cyclic structures ( $P_1 + P_2 = 1$, $C_n$ ) prior to metric separation. A quantitative algebraic derivation of the CHSH bound ( $2\sqrt{2}$), its uni fied origin with single-particle double-slit interference via the norm-preserving $\pm 45^\circ$ ( $\frac{1}{\sqrt{2}}$ ) projection, and numerical verification scripts are published in the companion repository: [MU-300/Non-Metric-Bell-and-Double-Slit](https://github.com/MU-300/Non-Metric-Bell-and-Double-Slit).
 
-本体系は連続的な背景計量や古典的な局所隠れた変数を仮定しておらず、相関は計量的分離の前の共有された代数・巡回構造（$P_1 + P_2 = 1$、$C_n$）から生じると捉えています。ノルムを保つ $\pm 45^\circ$（$\frac{1}{\sqrt{2}}$）の直交射影によって1粒子の二重スリット干渉と2粒子の相関を統一的に扱い、CHSH不等式の上限（$2\sqrt{2}$）を定量的に導出・数値検証したコードおよび図版は、関連リポジトリ [MU-300/Non-Metric-Bell-and-Double-Slit](https://github.com/MU-300/Non-Metric-Bell-and-Double-Slit) にて公開しています。
+本体系は連続的な背景計量や古典的な局所隠れた変数を仮定しておらず、相関は計量的分離の前の共有された代数・巡回構造（ $P_1 + P_2 = 1$、 $C_n$ ）から生じると捉えています。ノルムを保つ  $\pm 45^\circ$ （ $\frac{1}{\sqrt{2}}$ ）の直交射影によって1粒子の二重スリット干渉と2粒子の相関を統一的に扱い、CHSH不等式の上限（ $2\sqrt{2}$ ）を定量的に導出・数値検証したコードおよび図版は、関連リポジトリ [MU-300/Non-Metric-Bell-and-Double-Slit](https://github.com/MU-300/Non-Metric-Bell-and-Double-Slit) にて公開しています。
 
 
 ## Foundational Contrast: Static $`U(1) `$ Gauge vs. Dynamic $` C_n`$ Drive
