@@ -100,7 +100,7 @@ To clarify the positioning of this metric-free, discrete model, the table below 
 | **Singularity (Big Bang) Avoidance** | Undetermined (interpretations via brane collisions / duality) | Quantum bounce (Big Bounce: contraction to expansion) | Avoided via Hagedorn temperature and minimum radius (T-duality) | Structural constraints from algebraic positivity / symmetry (model-dependent) | Cyclic origin $(P_1, P_2)=(0,1)$, orthogonal projection, and boundary rounding (no diverging metric) |
 | **Reduction to 4D World** | Compactification of 7 extra dimensions or braneworlds | Quantum geometry in 4D (3D space + time) from the start | Only 3 spatial dimensions expand as winding strings unwind | Derived from branching of exceptional algebras / symmetries ($E_8 \to E_6, F_4$, etc.) | Projection onto observational space $P_1$ via orthogonal decomposition $P_1+P_2=1$ |
 | **Mechanism of Unification / Dynamics** | Unifies 5 superstring theories via dualities | Quantizes the Hamiltonian constraint of general relativity | T-duality and string thermodynamics | Symmetry groups ($F_4, E_6, E_7, E_8$) and octonionic algebra | Decomposition of transition operator $\mathcal{M}_n = P_1 U_n P_1$, non-commutative phase, and gear ratios ($3\pi, 2$) |
-| **Observational / Verification Approach** | Direct verification extremely difficult (requires Planck-scale energies) | Searches for CMB imprints, etc. (model-dependent parameters) | Subtle features in primordial gravitational waves / CMB spectra | Focuses on matching particle generations and symmetry structures | Under a single calibration ($\kappa$), compares structural consistency with known observational ratios such as Mercury precession ($3\pi$) and light deflection ($2$)|
+| **Observational / Verification Approach** | Direct verification extremely difficult (requires Planck-scale energies) | Searches for CMB imprints, etc. (model-dependent parameters) | Subtle features in primordial gravitational waves / CMB spectra | Focuses on matching particle generations and symmetry structures |Structural consistency test against known observational ratios (e.g., $3\pi$ vs. $2$ under a single $\kappa$)|
 
 ## 先行アプローチ（M理論・LQC・SGC・Jordan）との構造比較
 
@@ -114,7 +114,7 @@ To clarify the positioning of this metric-free, discrete model, the table below 
 | **特異点（ビッグバン）の回避** | 未確定（ブレーン衝突や双対性による解釈あり） | 量子バウンス（Big Bounce：収縮から膨張への反転） | Hagedorn温度・最小半径（T双対性）による回避 | 代数的正値性・対称性による構造的制約（モデル依存） | $(P_1, P_2)=(0,1)$ の巡回起点と直交射影・境界丸め込み（発散する計量自体を持たない） |
 | **4次元世界への落とし方** | 余剰7次元のコンパクト化やブレーンワールド | 最初から4次元（3次元空間+時間）の量子幾何学 | 巻き付き弦が解けることで3次元空間のみが膨張 | 例外型代数・対称性の分岐（ $E_8 \to E_6, F_4$ 等）から導出 | 直交射影分解 $P_1+P_2=1$ による観測空間 $P_1$ への射影 |
 | **統一・力学の仕組み** | 5つの超弦理論を双対性で1つに統合 | 一般相対性理論のハミルトニアン拘束を量子化 | T双対性と弦の熱力学 | 対称性群（ $F_4, E_6, E_7, E_8$ ）と八元数の代数構造 | 遷移演算子 $\mathcal{M}_n = P_1 U_n P_1$ の分解・非可換位相・ギヤ比（ $3\pi, 2$ ） |
-| **観測・検証のアプローチ** | プランクエネルギー付近を要するため直接検証が極めて困難 | CMBの痕跡探索など（モデル依存パラメータあり） | 原始重力波・CMBスペクトルのわずかな特徴 | 素粒子世代数・対称性構造との一致を重視 | 単一キャリブレーション（ $\kappa$ ）のもと、水星近日点移動（ $3\pi$ ）と光偏向（ $2$ ）等の既知の観測比率との構造的整合性を比較 |
+| **観測・検証のアプローチ** | プランクエネルギー付近を要するため直接検証が極めて困難 | CMBの痕跡探索など（モデル依存パラメータあり） | 原始重力波・CMBスペクトルのわずかな特徴 | 素粒子世代数・対称性構造との一致を重視 | 既知の観測比率との構造的整合性テスト（単一 $\kappa$ における $3\pi$ と $2$ の比など） |
 
 > **Scope & License Note / 適用範囲とライセンスに関する注記：**  
 > The **CC0 1.0 Universal** license applies solely to the original content, theoretical formulation, code, and diagrams of *Principal Ideal Cosmology*. All referenced external theories, frameworks, and concepts remain the intellectual property of their respective authors and fields.  
