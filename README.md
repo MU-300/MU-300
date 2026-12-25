@@ -88,10 +88,19 @@ Conventional physical theories typically begin by presupposing continuous spacet
 
 >  **Core Note / 要約** : Starting from principal-ideal stillness, the very process in which a **mapping rises from symmetry and rounds into a finite cycle $C_n$ via orthogonal projection** is what manifests as the frame rate and the pre-holographic projection. / 単項の静止から出発し、対称性によって **写像が立ち上がり、直交射影を経て有限巡回  $C_n$  へと丸め込まれるプロセス** そのものが、本理論における時間（フレームレート）およびホログラフィの原型として観測されます。
 
-## Related Frameworks / 関連理論との比較
+## Structural Comparison with Related Approaches (M-theory, LQC, SGC, Jordan)
 
-The table below positions **Principal Ideal Cosmology** alongside representative singularity-avoidance and emergent-spacetime approaches in the literature.  
-下表は、特異点回避および時空創発を扱う代表的な既存アプローチと、本フレームワーク（**Principal Ideal Cosmology**）の立場を比較したものです。
+To clarify the positioning of this metric-free, discrete model, the table below summarizes its structural correspondence with major theoretical approaches. Note that this table does not claim to replace or negate these frameworks; rather, it illustrates where a metric-free, discrete structure sits relative to them.
+
+| Item | M-theory | LQC (Loop Quantum Cosmology) | SGC (String Gas Cosmology) | Jordan (Jordan Algebra) | This Model (Metric-Free / Discrete Structure) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Fundamental Arena / Structure** | 11D continuous spacetime (1 time + 10 space) | 4D spin networks (discrete area and volume) | Gas of strings on a 9D spatial torus | Exceptional Jordan algebra ($J_3(\mathbb{O})$, etc.) and octonions ($\mathbb{O}$) | Higher-dimensional discrete lattices ($E_8, H_4, D_4$, etc.) and orthogonal projection $P_1+P_2=1$ |
+| **Basic Constituents** | 1D strings, 2D/5D branes (M2/M5-branes) | Loops and graphs (holonomies and fluxes) | Closed strings with winding and momentum modes | Non-associative algebraic elements ($3\times 3$ Hermitian octonion matrices, etc.) | Cyclic group $C_n$ frame rotations and discrete reflections (Coxeter groups) |
+| **Treatment of "Time" and Metric** | Assumes continuous time and metric tensor $g_{\mu\nu}$ | Quantizes continuous time and metric (relational time / discrete evolution) | Continuous spacetime and metric (scale symmetry via T-duality) | Centers on algebraic structure, typically retaining continuous parameters | No continuous time or metric; described via frame rate ($C_n$) and projection Gram matrix $G_{ij}$ |
+| **Singularity (Big Bang) Avoidance** | Undetermined (interpretations via brane collisions / duality) | Quantum bounce (Big Bounce: contraction to expansion) | Avoided via Hagedorn temperature and minimum radius (T-duality) | Structural constraints from algebraic positivity / symmetry (model-dependent) | Cyclic origin $(P_1, P_2)=(0,1)$, orthogonal projection, and boundary rounding (no diverging metric) |
+| **Reduction to 4D World** | Compactification of 7 extra dimensions or braneworlds | Quantum geometry in 4D (3D space + time) from the start | Only 3 spatial dimensions expand as winding strings unwind | Derived from branching of exceptional algebras / symmetries ($E_8 \to E_6, F_4$, etc.) | Projection onto observational space $P_1$ via orthogonal decomposition $P_1+P_2=1$ |
+| **Mechanism of Unification / Dynamics** | Unifies 5 superstring theories via dualities | Quantizes the Hamiltonian constraint of general relativity | T-duality and string thermodynamics | Symmetry groups ($F_4, E_6, E_7, E_8$) and octonionic algebra | Decomposition of transition operator $\mathcal{M}_n = P_1 U_n P_1$, non-commutative phase, and gear ratios ($3\pi, 2$) |
+| **Observational / Verification Approach** | Direct verification extremely difficult (requires Planck-scale energies) | Searches for CMB imprints, etc. (model-dependent parameters) | Subtle features in primordial gravitational waves / CMB spectra | Focuses on matching particle generations and symmetry structures | Single calibration ($\kappa$) allows direct comparison of ratios such as Mercury precession ($3\pi$) and light deflection ($2$) |
 
 ## 先行アプローチ（M理論・LQC・SGC・Jordan）との構造比較
 
