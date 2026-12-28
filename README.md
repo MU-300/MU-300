@@ -47,9 +47,13 @@ Rather than presenting empirical claims or ad hoc quantum corrections, this fram
 
 ---
 ## Scope & Axiomatic Boundaries / 適用範囲および公理的境界
+### 0. Axiom of the Zero Seat (ゼロ座の公理)
 
+*The minimal structure of existence is defined solely by complementary orthogonal projections of the whole $1$ and the duality of "$0$": $P_1 + P_2 + 0 = 1 + 0$ and $P_1 P_2 = 0$. Here, "$0$" is not quantitative nothingness, but the **Zero Seat** acting simultaneously as an **additive margin** (preserving the completeness of $1$ without interference) and a **multiplicative severance** (forbidding overlap between $P_1$ and $P_2$, driving structural rounding, and yielding idempotence $P_1^2 = P_1$). Under the discrete cyclic frame rate $C_n$, transitions $P_1 U_n P_1$ rely on additive $0$ as the invariant center and multiplicative $0$ as a shutter between frames.*
+
+存在の最小構造は、全体 $1$ に対する相補的な直交射影と「$0$」の二重性——すなわち $P_1 + P_2 + 0 = 1 + 0$ および $P_1 P_2 = 0$——のみによって定義される。ここでの「$0$」は量的な「無」ではなく、全体の完全性 $1$ を非干渉に保つ**加法的余白（背景）**と、$P_1$ と $P_2$ の交わりを禁じて不要な自由度を丸め込み、べき等性 $P_1^2 = P_1$ を導く**乗法的断絶（境界）**という2つの役割を同時に担う**ゼロ座（The Zero Seat）**である。離散フレームレート $C_n$ における遷移 $P_1 U_n P_1$ では、加法的 $0$ が不動の中心、乗法的 $0$ がフレーム間の混線を防ぐシャッターとして機能する。
 ### 1. Axiom of Dimensionlessness & Metric-Free Formulation (無次元性および計量排除の公理)
-All algebraic operations in this framework—specifically cyclic frame-rate rotation ( $`C_n`$) and orthogonal projection ( $` P_1 + P_2 = 1, \; P_1 P_2 = 0`$)—are strictly defined over**dimensionless, metric-free algebraic structures**. This architecture does not incorporate external physical units (e.g., SI units such as meters, seconds, kilograms, or joules), continuous spacetime metrics, or empirical dimensional constants.
+All algebraic operations in this framework—specifically cyclic frame-rate rotation ( $`C_n`$) and orthogonal projection ( $` P_1 + P_2 = 1, \; P_1 P_2 = 0`$)—are strictly defined over **dimensionless, metric-free algebraic structures**. This architecture does not incorporate external physical units (e.g., SI units such as meters, seconds, kilograms, or joules), continuous spacetime metrics, or empirical dimensional constants.
 本体系におけるすべての代数的演算――すなわち基本フレームレート $`C_n `$ における離散回転および直交射影（ $` P_1 + P_2 = 1, \; P_1 P_2 = 0`$ ）――は、**物理単位や連続時空の計量を一切排除した純粋な無次元構造** の上で厳密に定義される。メートル、秒、キログラム、ジュールなどの外部計量単位や経験的な次元付き物理定数は本公理系に含まれない。
 
 ### 2. Post-Hoc Nature of Physical Scales (物理的スケールの事後性)
