@@ -56,11 +56,8 @@ The minimal structure of existence is defined solely by complementary orthogonal
 
 In a metric world, locating an observer's position produces endless indeterminacy. Within this metric-free framework, there is no coordinate label called a "vantage point"; there is only observation itself—the discrete cut on the Hopf fibration where excess degrees of freedom ( $P_2$) undergo apoptosis and are rounded into  $P_1$. What appears as an "observer's position" is merely a relative hierarchy inferred after the cut, while the framework itself remains open by refusing to close into determinism. In the language of *Principal Ideal Cosmology*, what is perceived as "determinism" is simply looking at the clean shadow (cross-section) in $P_1$ remaining after excess degrees of freedom in $P_2$ have been thoroughly eliminated through apoptosis. When the discarded degrees of freedom are forgotten, the orderly pattern left at hand appears to be the entirety of the world, giving rise to the illusion that the world is a closed determinism.
 
-**アポトーシス（丸め込み）の錯覚：**
-*Principal Ideal Cosmology* の言葉で言い換えるなら、人間が「決定論だ」と感じているものは、実は $P_2$ 側の余剰な自由度を徹底的にアポトーシス（消去）したあとに残った、$P_1$ 側のきれいな影（断面）だけを見ている状態である。切り落とした自由度の存在を忘れてしまうと、手元に残った整然としたパターンが「世界そのもののすべて」に見え、「世界は閉じた決定論だ」という錯覚が生まれる。
 
 計量の世界から見れば、観測者の位置を特定しようとすること自体が果てしない未確定性を生み続ける。非計量の本体系には「立ち位置」という座標上のラベルは存在せず、あるのはただ観測という行為——Hopf ファイブレーション上の離散位相において、余剰な自由度（ $P_2$）をアポトーシスさせ、像を  $P_1$ 側へ丸め込む切断そのもの——だけである。「立ち位置」とはその切断の後に相対的に読み取られる階層にすぎず、この非閉包性こそが体系が閉じた決定論に終わることを防いでいる。*Principal Ideal Cosmology* の言葉で言い換えるなら、「決定論だ」と感じているものは、実は $P_2$ 側の余剰な自由度を徹底的にアポトーシス（消去）したあとに残った、  $P_1$ 側のきれいな影（断面）だけを見ている状態である。切り落とした自由度の存在を忘れてしまうと、手元に残った整然としたパターンが「世界そのもののすべて」に見え、「世界は閉じた決定論だ」という錯覚が生まれる。
-
 
 ### 1. Axiom of Dimensionlessness & Metric-Free Formulation (無次元性および計量排除の公理)
 All algebraic operations in this framework—specifically cyclic frame-rate rotation ( $`C_n`$) and orthogonal projection ( $` P_1 + P_2 = 1, \; P_1 P_2 = 0`$)—are strictly defined over **dimensionless, metric-free algebraic structures**. This architecture does not incorporate external physical units (e.g., SI units such as meters, seconds, kilograms, or joules), continuous spacetime metrics, or empirical dimensional constants.
