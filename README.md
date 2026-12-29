@@ -49,7 +49,7 @@ Rather than presenting empirical claims or ad hoc quantum corrections, this fram
 
 In this metric-free architecture, an "observation point" is not a spatial coordinate (x, y, z, t), but the non-metric holographic projection rule itself—choosing which symmetry cross-section of H_4 to illuminate as the $P_1$ window ($P_1 + P_2 = 1,\; P_1P_2 = 0,\; P_1^2 = P_1$). See [Cn-Rotation-Root-Visualizer](https://github.com/MU-300/Cn-Rotation-Root-Visualizer) for the interactive $D_4$ (source) and $G_2$ (minimal-limit) cutouts.
 
-計量を排した本体系において、「観測点」は空間座標 $(x, y, z, t)$ の一点ではなく、全体構造（ $H_4$）からどの対称断面を  $P_1$ の窓として選択するか（ $P_1 + P_2 = 1,\; P_1P_2 = 0,\; P_1^2 = P_1$）という非計量・ホログラフィ的射影ルールそのものである。源泉の切断面（$D_4$）と最小極限の影（$G_2$）による視覚化は [Cn-Rotation-Root-Visualizer](https://github.com/MU-300/Cn-Rotation-Root-Visualizer) を参照。
+計量を排した本体系において、「観測点」は空間座標 $(x, y, z, t)$ の一点ではなく、全体構造（ $H_4$）からどの対称断面を  $P_1$ の窓として選択するか（ $P_1 + P_2 = 1,\; P_1P_2 = 0,\; P_1^2 = P_1$）という非計量・ホログラフィ的射影ルールそのものである。源泉の切断面（ $D_4$）と最小極限の影（ $G_2$）による視覚化は [Cn-Rotation-Root-Visualizer](https://github.com/MU-300/Cn-Rotation-Root-Visualizer) を参照。
 
 ---
 ## Scope & Axiomatic Boundaries / 適用範囲および公理的境界
