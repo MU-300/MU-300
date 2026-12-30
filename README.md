@@ -20,10 +20,10 @@ In **Principal Ideal Cosmology**, all phenomena are described without an absolut
 
 中学・高校の物理教育は、出発点に3つの大きなすり替えを含んでいます。
 1. **質量を無視したのに、あとから「引力」を原因に据える矛盾：** 重い物も軽い物も同じように落ちるにもかかわらず、運動方程式 $m\ddot{y} = -mg$ でわざわざ両辺に質量 $m$ を導入してから消去しています。
-2. **観測は離散（$t_1, t_2, \dots$）なのに、「積分（連続）」を正とする錯覚：** 滑らかな連続極限（$\int$）は計算上の便宜であって、観測そのものではありません。
+2. **観測は離散（ $t_1, t_2, \dots$）なのに、「積分（連続）」を正とする錯覚：** 滑らかな連続極限（ $\int$）は計算上の便宜であって、観測そのものではありません。
 3. **「過去の $t_1$ から今の $t_2$ までの距離」を測る前に、座標の原点を決めていない矛盾：** 地球・太陽・銀河中心のどこを原点に取るかで同じ移動距離が全く変わるように、原点選びは観測窓 $P_1$ へのラベル貼りにすぎません。
 
-**単項イデアル宇宙論（Principal Ideal Cosmology）**では、絶対的な原点や過去の蓄積を前提とせず、$P_1 + P_2 = 1$ と巡回群 $C_n$ に基づく毎フレームの離散的な引き継ぎ（$\theta_{k+1} = \theta_k + \delta_k$）としてすべての現象を統一的に記述します。
+**単項イデアル宇宙論（Principal Ideal Cosmology）** では、絶対的な原点や過去の蓄積を前提とせず、 $P_1 + P_2 = 1$ と巡回群 $C_n$ に基づく毎フレームの離散的な引き継ぎ（ $\theta_{k+1} = \theta_k + \delta_k$）としてすべての現象を統一的に記述します。
 
 >### Contact & Inquiries / お問い合わせについて
 >Please use **GitHub Issues** in the relevant repository for any questions, feedback, or technical discussions. Private email inquiries and individual support requests are not accepted.
