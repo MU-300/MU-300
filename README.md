@@ -48,11 +48,13 @@ In **Principal Ideal Cosmology**, all phenomena are described without an absolut
 **Standard View:** The fact that distances depend on the choice of origin is already resolved by translational symmetry and general covariance—physical laws are written independently of coordinate choices.
 * **Our Stance:** General covariance guarantees that the *form* of an equation stays invariant when transforming from coordinate system A to B, yet it still presupposes that a global coordinate chart (a map) can be laid down beforehand.
 * **Difference:** An actual observer never accesses a global map of the universe, only the partition between their observation window (P₁) and its complement (P₂) under P₁ + P₂ = 1. Rather than saying "any origin may be chosen," this framework defines no global coordinates or origin at all, describing dynamics solely through local frame-to-frame handovers.
+* **See also (Metric-free vantage points):** This framework provides [Cn-Rotation-Root-Visualizer](https://github.com/MU-300/Cn-Rotation-Root-Visualizer), an interactive browser visualization of discrete Cₙ rotations and metric-free observation points (D₄ triality folding and G₂ dual-hexagon cutouts) without a fixed coordinate origin.
 
 **反論3：「座標不変性によって原点の問題は解決済みである」**
 * **想定される反論：** どこを原点に取るかで距離が変わることは、現代物理学では並進対称性や一般共変性（座標変換に対する不変性）として解決済みであり、物理法則は座標の選び方に依らない形で書かれている。
 * **本理論の立場：** 従来の相対論は「座標系Aから座標系Bへ変換しても法則の形が変わらない」ことを保証しますが、そもそも「大域的な座標系（地図）を事前に張れること」自体を前提としています。
 * **本理論の差別化：** 実際の観測者がアクセスできるのは全宇宙の座標地図ではなく、自身の「観測窓 P₁」と「それ以外 P₂」の切り分け（P₁ + P₂ = 1）だけです。「任意の原点を選んでよい（座標共変性）」のではなく、最初から大域的な座標や原点を定義せず、局所的なフレーム間の引き継ぎ（handover）のみで記述します。
+* **関連リポジトリ（計量なしの観測点）：** 本体系は固定された座標原点を使わずに、離散フレーム Cₙ 回転と計量なしの観測点（D₄ トライアリティ畳み込み・G₂ 二重六角形切り出し）をブラウザ上で確認できる実装は [Cn-Rotation-Root-Visualizer](https://github.com/MU-300/Cn-Rotation-Root-Visualizer) を参照してください。
 
 **単項イデアル宇宙論（Principal Ideal Cosmology）** では、絶対的な原点や過去の蓄積を前提とせず、 $P_1 + P_2 = 1$ と巡回群 $C_n$ に基づく毎フレームの離散的な引き継ぎ（ $\theta_{k+1} = \theta_k + \delta_k$）としてすべての現象を統一的に記述します。
 
