@@ -22,6 +22,37 @@ In **Principal Ideal Cosmology**, all phenomena are described without an absolut
 1. **質量を無視したのに、あとから「引力」を原因に据える矛盾：** 重い物も軽い物も同じように落ちるにもかかわらず、運動方程式 $m\ddot{y} = -mg$ でわざわざ両辺に質量 $m$ を導入してから消去しています。
 2. **観測は離散（ $t_1, t_2, \dots$）なのに、「積分（連続）」を正とする錯覚：** 滑らかな連続極限（ $\int$）は計算上の便宜であって、観測そのものではありません。
 3. **「過去の $t_1$ から今の $t_2$ までの距離」を測る前に、座標の原点を決めていない矛盾：** 地球・太陽・銀河中心のどこを原点に取るかで同じ移動距離が全く変わるように、原点選びは観測窓 $P_1$ へのラベル貼りにすぎません。
+## Anticipating Standard Objections / 想定される標準物理学からの反論と本理論の立場
+
+### Objection 1: "General Relativity already eliminated gravitational force."
+**Standard View:** Mass *m* cancels out as a consequence of the equivalence principle (*m*ᵢ = *m*₉), and General Relativity (GR) already replaces gravitational "force" with spacetime curvature. Isn't this critique aimed only at Newtonian simplifications?
+* **Our Stance:** We acknowledge that GR replaced gravitational "force" with geometry. However, GR still presupposes a continuous spacetime manifold (metric *g*ₘᵥ) and a stress-energy tensor (*T*ₘᵥ) encoding mass-energy distribution.
+* **Difference:** Principal Ideal Cosmology assumes neither continuous spacetime nor a metric. It derives the same structural observables (such as light deflection and Mercury's perihelion shift) purely from orthogonal projection (P₁ + P₂ = 1) and discrete frame handovers.
+
+**反論1：「一般相対性理論はすでに重力を幾何学化している」**
+* **想定される反論：** 質量 *m* が消えるのは等価原理（慣性質量＝重力質量）の帰結であり、一般相対性理論（GR）はすでに重力を「力」ではなく「時空の曲率」として扱っている。批判は高校物理（ニュートン力学）の教育的簡略化にしか当てはまらないのではないか。
+* **本理論の立場：** GRが「引力」を幾何学に置き換えた点は認めます。しかしGRも依然として「連続的な時空多様体（計量 *g*ₘᵥ）」と「エネルギー運動量テンソル（質量・エネルギー分布 *T*ₘᵥ）」を前提としています。
+* **本理論の差別化：** 本体系は時空の連続性や計量すら仮定せず、純粋な直交射影（P₁ + P₂ = 1）と離散更新だけで同じ構造的観測量（光の偏向や水星の近日点移動など）を導く点が決定的に異なります。
+
+### Objection 2: "Continuous calculus is a valid macroscopic limit."
+**Standard View:** Even if observations are discrete at micro scales, taking the continuum limit (Δ*t* → 0) is mathematically justified and extraordinarily accurate macroscopically. Why discard integration?
+* **Our Stance:** We do not deny the practical power of continuous approximations in engineering and macroscopic physics. However, placing infinitesimals and continua at the foundation incurs severe costs: UV divergences (infinities) in quantum gravity and the conceptual gap between discrete observation and continuous time evolution (the measurement problem).
+* **Difference:** By founding the framework directly on finite discrete steps governed by the cyclic group Cₙ (θₖ₊₁ = θₖ + δₖ), divergences and the continuous–discrete gap are avoided by construction.
+
+**反論2：「微積分は有効なマクロ近似である」**
+* **想定される反論：** ミクロな観測が離散的であっても、マクロなスケールで微積分（連続近似 Δ*t* → 0）を使うことは数学的に正当化されており、圧倒的な精度を出している。なぜわざわざ積分を捨てるのか。
+* **本理論の立場：** 連続近似が工学やマクロ物理で極めて有効であることは否定しません。しかし無限小や連続体を基礎に置く代償として、量子重力における「発散（無限大の困難）」や、離散的な観測と連続的な時間発展の断絶（観測問題）が生じています。
+* **本理論の差別化：** 最初から巡回群 Cₙ に基づく有限の離散ステップ（θₖ₊₁ = θₖ + δₖ）を基礎に置くことで、発散や連続・離散のギャップを原理的に回避します。
+
+### Objection 3: "Coordinate invariance already solves the origin problem."
+**Standard View:** The fact that distances depend on the choice of origin is already resolved by translational symmetry and general covariance—physical laws are written independently of coordinate choices.
+* **Our Stance:** General covariance guarantees that the *form* of an equation stays invariant when transforming from coordinate system A to B, yet it still presupposes that a global coordinate chart (a map) can be laid down beforehand.
+* **Difference:** An actual observer never accesses a global map of the universe, only the partition between their observation window (P₁) and its complement (P₂) under P₁ + P₂ = 1. Rather than saying "any origin may be chosen," this framework defines no global coordinates or origin at all, describing dynamics solely through local frame-to-frame handovers.
+
+**反論3：「座標不変性によって原点の問題は解決済みである」**
+* **想定される反論：** どこを原点に取るかで距離が変わることは、現代物理学では並進対称性や一般共変性（座標変換に対する不変性）として解決済みであり、物理法則は座標の選び方に依らない形で書かれている。
+* **本理論の立場：** 従来の相対論は「座標系Aから座標系Bへ変換しても法則の形が変わらない」ことを保証しますが、そもそも「大域的な座標系（地図）を事前に張れること」自体を前提としています。
+* **本理論の差別化：** 実際の観測者がアクセスできるのは全宇宙の座標地図ではなく、自身の「観測窓 P₁」と「それ以外 P₂」の切り分け（P₁ + P₂ = 1）だけです。「任意の原点を選んでよい（座標共変性）」のではなく、最初から大域的な座標や原点を定義せず、局所的なフレーム間の引き継ぎ（handover）のみで記述します。
 
 **単項イデアル宇宙論（Principal Ideal Cosmology）** では、絶対的な原点や過去の蓄積を前提とせず、 $P_1 + P_2 = 1$ と巡回群 $C_n$ に基づく毎フレームの離散的な引き継ぎ（ $\theta_{k+1} = \theta_k + \delta_k$）としてすべての現象を統一的に記述します。
 
