@@ -9,6 +9,21 @@
 > 本理論の核心的着想・公理系・宇宙論的枠組み（単項イデアルによる直交射影   $P_1 + P_2 = 1$  、離散周期  $C_{10}$  に基づく位相折り畳みと再展開サイクル等）はすべて著者（Moriaki Mizuno）の独創によるものです。その上で、各命題の代数的整合性の点検、Pythonによる離散座標・群論シミュレーションの実装、図式化、および日英バイリンガル文書化のプロセスにおいて、AI（Gemini）による考察サポートおよび数値検証を活用しています。
 >
 > All core theoretical concepts, axioms, and the overarching cosmological framework presented in this work—including orthogonal projection via principal ideals ($P_1 + P_2 = 1$) and the bidirectional Phase Folding/Unfolding cycle governed by discrete period $C_{10}$—are the original work of the author (Moriaki Mizuno / MU-300). Throughout the development process, AI (Gemini) was utilized as a collaborative analytical and verification assistant for checking algebraic consistency, implementing Python numerical/group-theoretic simulations, generating diagrams, and standardizing bilingual documentation.
+## Why Start with "Rethinking the Equivalence Principle," "Discreteness," and "No Origin"? / なぜ「等価原理の見直し」「離散」「原点なし」から始めるのか
+
+High school physics contains three subtle sleights of hand at its starting line:
+1. **Ignoring mass, then installing "gravity" as the cause:** Although heavy and light objects fall identically, $m\ddot{y} = -mg$ introduces mass $m$ on both sides only to cancel it out.
+2. **Assuming continuity ($\int$) when every observation is discrete ($t_1, t_2, \dots$):** The smooth integral limit is a computational convenience, not what we actually observe.
+3. **Leaving the coordinate origin undecided:** Measuring the "distance from past $t_1$ to present $t_2$" depends entirely on whether the origin sits on the Earth, the Sun, or the galactic center—a label assigned to the observation window $P_1$.
+
+In **Principal Ideal Cosmology**, all phenomena are described without an absolute origin or continuous accumulation, purely as discrete frame-by-frame handovers ($\theta_{k+1} = \theta_k + \delta_k$) under $P_1 + P_2 = 1$ and cyclic frame rates $C_n$.
+
+中学・高校の物理教育は、出発点に3つの大きなすり替えを含んでいます。
+1. **質量を無視したのに、あとから「引力」を原因に据える矛盾：** 重い物も軽い物も同じように落ちるにもかかわらず、運動方程式 $m\ddot{y} = -mg$ でわざわざ両辺に質量 $m$ を導入してから消去しています。
+2. **観測は離散（$t_1, t_2, \dots$）なのに、「積分（連続）」を正とする錯覚：** 滑らかな連続極限（$\int$）は計算上の便宜であって、観測そのものではありません。
+3. **「過去の $t_1$ から今の $t_2$ までの距離」を測る前に、座標の原点を決めていない矛盾：** 地球・太陽・銀河中心のどこを原点に取るかで同じ移動距離が全く変わるように、原点選びは観測窓 $P_1$ へのラベル貼りにすぎません。
+
+**単項イデアル宇宙論（Principal Ideal Cosmology）**では、絶対的な原点や過去の蓄積を前提とせず、$P_1 + P_2 = 1$ と巡回群 $C_n$ に基づく毎フレームの離散的な引き継ぎ（$\theta_{k+1} = \theta_k + \delta_k$）としてすべての現象を統一的に記述します。
 
 >### Contact & Inquiries / お問い合わせについて
 >Please use **GitHub Issues** in the relevant repository for any questions, feedback, or technical discussions. Private email inquiries and individual support requests are not accepted.
