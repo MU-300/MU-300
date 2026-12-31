@@ -57,7 +57,39 @@ In **Principal Ideal Cosmology**, all phenomena are described without an absolut
 * **関連リポジトリ（計量なしの観測点）：** 本体系は固定された座標原点を使わずに、離散フレーム Cₙ 回転と計量なしの観測点（D₄ トライアリティ畳み込み・G₂ 二重六角形切り出し）をブラウザ上で確認できる実装は [Cn-Rotation-Root-Visualizer](https://github.com/MU-300/Cn-Rotation-Root-Visualizer) を参照してください。
 
 Building on this stance, **Principal Ideal Cosmology** describes all phenomena without an absolute origin or continuous accumulation, purely as discrete frame-by-frame handovers (θₖ₊₁ = θₖ + δₖ) under P₁ + P₂ = 1 and cyclic frame rates Cₙ.
-<br>以上の立場を踏まえ、**単項イデアル宇宙論（Principal Ideal Cosmology）** では、絶対的な原点や過去の蓄積を前提とせず、 $P_1 + P_2 = 1$ と巡回群 $C_n$ に基づく毎フレームの離散的な引き継ぎ（ $\theta_{k+1} = \theta_k + \delta_k$）としてすべての現象を統一的に記述します。
+<br>以上の立場を踏まえ、**単項イデアル宇宙論（Principal Ideal Cosmology）** では、絶対的な原点や過去の蓄積を前提とせず、 $P_1 + P_2 = 1$ と巡回群 $C_n$ に基づく毎フレームの離散的な引き継ぎ（ $\theta_{k+1} = \theta_k + \delta_k$）としてすべての現象を統一的に記述します。　以下、読むうえで重要となる全体構造です。
+
+## Architecture Tree / 全体構造
+
+```text
+【全体骨格構造】
+八元数の整数系: 0-integers（オクタヴィアン / E₈ ゴセット格子・240個）
+│
+├── 直交射影・分解 (P₁ + P₂ = 1, P₁P₂ = 0)
+│
+├── [P₁ 側] 正600胞体 H₄（120頂点 / 基準スケール × 1）
+│   └── 24-cell [F₄ / D₄] × 5 組み
+│
+└── [P₂ 側] 正600胞体 H₄（120頂点 / 黄金比スケール × φ）
+    └── 24-cell [F₄ / D₄] × 5 組み
+
+        │
+        ▼ 【軸】両側（P₁ / P₂）を束ねる共通の蝶番
+        D₄（トライアリティ：3方向を対等に折り畳む対称軸）
+        │
+        ▼ 【観測点】計量なしの切り出し窓（Cn-Rotation-Root-Visualizer）
+        G₂（30°ずれた二重六角形：位相差が角度だけで現れる最小の窓）
+        │
+        ▼ 【現象側】射影降下と離散フレーム Cₙ の収束（Cn-Slit-Scattering-Visualizer 等）
+        ├── P₁ 単独（1ノード / 空間側）
+        │   └── 単スリット回折（sinc² 型への収束）、古典／1ノード上限 |S| ≤ 2
+        │
+        ├── P₁ と P₂ の干渉（2ノード / 相関側）
+        │   └── 干渉の射影降下、位相コヒーレンスによる CHSH 破れ（2 < |S| ≤ 2√2）
+        │
+        └── F₄ → A₄（構造・形態側）
+            └── 現象界の「形」（5回対称・物質／アミノ酸シード等）への着地
+```
 
 >### Contact & Inquiries / お問い合わせについて
 >Please use **GitHub Issues** in the relevant repository for any questions, feedback, or technical discussions. Private email inquiries and individual support requests are not accepted.
