@@ -56,8 +56,8 @@ In **Principal Ideal Cosmology**, all phenomena are described without an absolut
 * **本理論の差別化：** 実際の観測者がアクセスできるのは全宇宙の座標地図ではなく、自身の「観測窓 P₁」と「それ以外 P₂」の切り分け（P₁ + P₂ = 1）だけです。「任意の原点を選んでよい（座標共変性）」のではなく、最初から大域的な座標や原点を定義せず、局所的なフレーム間の引き継ぎ（handover）のみで記述します。
 * **関連リポジトリ（計量なしの観測点）：** 本体系は固定された座標原点を使わずに、離散フレーム Cₙ 回転と計量なしの観測点（D₄ トライアリティ畳み込み・G₂ 二重六角形切り出し）をブラウザ上で確認できる実装は [Cn-Rotation-Root-Visualizer](https://github.com/MU-300/Cn-Rotation-Root-Visualizer) を参照してください。
 
-Building on this stance, **Principal Ideal Cosmology** describes all phenomena without an absolute origin or continuous accumulation, purely as discrete frame-by-frame handovers (θₖ₊₁ = θₖ + δₖ) under P₁ + P₂ = 1 and cyclic frame rates Cₙ.
-<br>以上の立場を踏まえ、**単項イデアル宇宙論（Principal Ideal Cosmology）** では、絶対的な原点や過去の蓄積を前提とせず、 $P_1 + P_2 = 1$ と巡回群 $C_n$ に基づく毎フレームの離散的な引き継ぎ（ $\theta_{k+1} = \theta_k + \delta_k$）としてすべての現象を統一的に記述します。　以下、読むうえで重要となる全体構造です。
+**Building on this stance, Principal Ideal Cosmology describes all phenomena without an absolute origin or continuous accumulation, purely as discrete frame-by-frame handovers (θₖ₊₁ = θₖ + δₖ) under P₁ + P₂ = 1 and cyclic frame rates Cₙ. The tree below provides the overarching structural map from the octonionic foundation to phenomenological observables, serving as a guide to the subsequent sections.**
+<br>**以上の立場を踏まえ、単項イデアル宇宙論（Principal Ideal Cosmology）では、絶対的な原点や過去の蓄積を前提とせず、P₁ + P₂ = 1 と巡回群 Cₙ に基づく毎フレームの離散的な引き継ぎ（θₖ₊₁ = θₖ + δₖ）としてすべての現象を統一的に記述します。以下のツリー図は、八元数の土台から現象側の観測までを一望する全体構造であり、以降の内容を読むための見取り図となります。**
 
 ## Architecture Tree / 全体構造
 
