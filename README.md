@@ -77,8 +77,8 @@ In **Principal Ideal Cosmology**, all phenomena are described without an absolut
         ▼ 【軸】両側（P₁ / P₂）を束ねる共通の蝶番
         D₄（トライアリティ：3方向を対等に折り畳む対称軸）
         │
-        ▼ 【観測点】計量なしの切り出し窓（Cn-Rotation-Root-Visualizer）
-        G₂（30°ずれた二重六角形：位相差が角度だけで現れる最小の窓）
+        ▼ 【観測点】 計量なしの切り出し窓 (Cn-Rotation-Root-Visualizer)
+        G₂ (30°ずれた二重六角形：位相差が角度だけで現れる最小の窓 / 八元数の自己同型Aut(𝕆)による起点)
         │
         ▼ 【現象側】射影降下と離散フレーム Cₙ の収束（Cn-Slit-Scattering-Visualizer 等）
         ├── P₁ 単独（1ノード / 空間側）
