@@ -87,8 +87,8 @@ In **Principal Ideal Cosmology**, all phenomena are described without an absolut
         ├── P₁ と P₂ の干渉（2ノード / 相関側）
         │   └── 干渉の射影降下、位相コヒーレンスによる CHSH 破れ（2 < |S| ≤ 2√2）
         │
-        └── F₄ → A₄（構造・形態側）
-            └── 現象界の「形」（5回対称・物質／アミノ酸シード等）への着地
+        └── F₄ → A₄（構造側）
+            └── 現象としての構造（5回対称・物質／分子構造等）への着地
 ```
 
 >### Contact & Inquiries / お問い合わせについて
