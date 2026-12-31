@@ -59,6 +59,34 @@ In **Principal Ideal Cosmology**, all phenomena are described without an absolut
 **Building on this stance, Principal Ideal Cosmology describes all phenomena without an absolute origin or continuous accumulation, purely as discrete frame-by-frame handovers (θₖ₊₁ = θₖ + δₖ) under P₁ + P₂ = 1 and cyclic frame rates Cₙ. The tree below provides the overarching structural map from the octonionic foundation to phenomenological observables, serving as a guide to the subsequent sections.**
 <br>**以上の立場を踏まえ、単項イデアル宇宙論（Principal Ideal Cosmology）では、絶対的な原点や過去の蓄積を前提とせず、P₁ + P₂ = 1 と巡回群 Cₙ に基づく毎フレームの離散的な引き継ぎ（θₖ₊₁ = θₖ + δₖ）としてすべての現象を統一的に記述します。以下のツリー図は、八元数の土台から現象側の観測までを一望する全体構造であり、以降の内容を読むための見取り図となります。**
 
+[Global Skeletal Structure]
+Octonionic Integer System: 0-integers (Octavians / E₈ Gosset Lattice, 240 vertices)
+│
+├── Orthogonal Projection & Decomposition (P₁ + P₂ = 1, P₁P₂ = 0)
+│
+├── [P₁ Side] 600-cell H₄ (120 vertices / Base scale × 1)
+│   └── 24-cell [F₄ / D₄] × 5 sets
+│
+└── [P₂ Side] 600-cell H₄ (120 vertices / Golden ratio scale × φ)
+    └── 24-cell [F₄ / D₄] × 5 sets
+
+        │
+        ▼ [Axis] Common hinge unifying both sides (P₁ / P₂)
+        D₄ (Triality: symmetry axis folding three directions equally)
+        │
+        ▼ [Observation Point] Metric-free cutout window (Cn-Rotation-Root-Visualizer)
+        G₂ (30°-offset double hexagon: minimal window where phase difference appears purely via angle / origin via octonionic automorphism Aut(𝕆))
+        │
+        ▼ [Phenomenological Side] Projection descent & discrete Cₙ convergence (Cn-Slit-Scattering-Visualizer, etc.)
+        ├── P₁ Only (1-Node / Spatial Side)
+        │   └── Single-slit diffraction (convergence to sinc²), classical / 1-node bound |S| ≤ 2
+        │
+        ├── P₁ & P₂ Interference (2-Node / Correlation Side)
+        │   └── Projection descent of interference; CHSH violation via phase coherence (2 < |S| ≤ 2√2)
+        │
+        └── F₄ → A₄ (Structure Side)
+            └── Landing in phenomenal structure (5-fold symmetry, matter / molecular structure, etc.)
+
 ## Architecture Tree / 全体構造
 
 ```text
