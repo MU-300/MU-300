@@ -59,6 +59,9 @@ In **Principal Ideal Cosmology**, all phenomena are described without an absolut
 **Building on this stance, Principal Ideal Cosmology describes all phenomena without an absolute origin or continuous accumulation, purely as discrete frame-by-frame handovers (θₖ₊₁ = θₖ + δₖ) under P₁ + P₂ = 1 and cyclic frame rates Cₙ. The tree below provides the overarching structural map from the octonionic foundation to phenomenological observables, serving as a guide to the subsequent sections.**
 <br>**以上の立場を踏まえ、単項イデアル宇宙論（Principal Ideal Cosmology）では、絶対的な原点や過去の蓄積を前提とせず、P₁ + P₂ = 1 と巡回群 Cₙ に基づく毎フレームの離散的な引き継ぎ（θₖ₊₁ = θₖ + δₖ）としてすべての現象を統一的に記述します。以下のツリー図は、八元数の土台から現象側の観測までを一望する全体構造であり、以降の内容を読むための見取り図となります。**
 
+## Architecture Tree / 全体構造
+
+```text
 [Global Skeletal Structure]
 Octonionic Integer System: 0-integers (Octavians / E₈ Gosset Lattice, 240 vertices)
 │
@@ -87,9 +90,6 @@ Octonionic Integer System: 0-integers (Octavians / E₈ Gosset Lattice, 240 vert
         └── F₄ → A₄ (Structure Side)
             └── Landing in phenomenal structure (5-fold symmetry, matter / molecular structure, etc.)
 
-## Architecture Tree / 全体構造
-
-```text
 【全体骨格構造】
 八元数の整数系: 0-integers（オクタヴィアン / E₈ ゴセット格子・240個）
 │
