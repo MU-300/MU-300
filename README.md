@@ -147,9 +147,6 @@ Octonionic Integer System: 0-integers (Octavians / E₈ Gosset Lattice, 240 vert
 > The ratios shown in the animations are analogous to the **coaxial gear ratio of a clock's second, minute, and hour hands**—not separate-axis mechanical overdrive. They represent **single-clock division** relative to a shared discrete clock ($C_{120}$) and the resulting **max remainder** (quantization residue under $P_1 + P_2 = 1$), driven without physical time or speed. The inner $C_n$ fiber is a discrete cyclic group ($g^n = 1$), distinct from the continuous $U(1)/S^1$ of physics.
 > (※ ここでいう「ギア比」は自転車のような別軸の増速ではなく、時計の秒針・分針・時針のような **同軸の単一クロック分周**です。共通の離散クロック $C_{120}$ に対する分周と **最大剰余**（ $P_1+P_2=1$ における量子化誤差の上限）を表し、物理的な時間・速さは含みません。また内輪の $C_n$ は有限巡回群（ $g^n=1$）であり、物理学の連続的な $U(1)/S^1$ とは異なります。)
 
-> **Note on "Gear Ratio" & Drive Source (ギア比・駆動源の定義注記):**
-> *(※ すでに配置されている現在の注記ブロックをそのまま維持)*
-
 * ▶ **[Explore Discrete Cₙ Division & Max Remainder Visualizers (4 Interactive Models)](リンク先URL)**
   *(Companion suite to the 3-layer projection animations above: inspecting 2T/2I/Assoc. correspondence, Affine E₈/D₄ triality, Zero-Seat S¹ synchronization, and C₁₂₀ single-clock division with Max Remainder / 上記3層アニメーションの検証・補足版：単一クロック分周と「最大剰余（量子化精度）」を調べる4つのインタラクティブ・ビジュアライザー)*
 
